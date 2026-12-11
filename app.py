@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import base64
+import io
 import json
 import mimetypes
 from html import escape
@@ -8,6 +9,7 @@ from pathlib import Path
 from textwrap import dedent
 
 import pandas as pd
+import requests
 import streamlit as st
 from PIL import Image
 
@@ -114,7 +116,10 @@ def consultation_sentence(vehicle_name: str, option_name: str, sales_point: str)
     return f"{vehicle_name} 상담에서는 '{option_name}'을 고객이 바로 체감할 수 있는 편의·안전 포인트로 설명하면 좋습니다."
 
 
+@st.cache_data(show_spinner=False)
 def image_file_to_data_url(path: Path) -> str:
+    # 히어로·썸네일 이미지를 base64로 바꾸는 작업을 매번 반복하지 않고
+    # 파일이 바뀌지 않는 한 한 번만 수행합니다.
     mime = mimetypes.guess_type(path.name)[0] or "image/png"
     data = base64.b64encode(path.read_bytes()).decode("ascii")
     return f"data:{mime};base64,{data}"
@@ -225,11 +230,21 @@ def load_price_checks(version: int) -> pd.DataFrame:
     return df.sort_values("checked_at").drop_duplicates(["vehicle", "url"], keep="last")[columns]
 
 
-@st.cache_data(show_spinner=False, ttl=600)
+@st.cache_data(show_spinner=False, ttl=3600)
 def load_newcar_roadmap() -> pd.DataFrame:
-    try:
-        df = pd.read_csv(NEWCAR_ROADMAP_URL) if NEWCAR_ROADMAP_URL else pd.read_csv(NEWCAR_ROADMAP)
-    except Exception:
+    # 구글 시트는 첫 화면을 그리기 전에 받아오던 외부 요청이라,
+    # 느릴 때 앱 전체가 멈춰 보였습니다. 5초 타임아웃을 두고,
+    # 실패하면 로컬 파일로 바로 대체해 첫 화면을 막지 않습니다.
+    # 캐시도 10분에서 1시간으로 늘려 외부 요청 횟수를 줄였습니다.
+    df = None
+    if NEWCAR_ROADMAP_URL:
+        try:
+            resp = requests.get(NEWCAR_ROADMAP_URL, timeout=5)
+            resp.raise_for_status()
+            df = pd.read_csv(io.StringIO(resp.content.decode("utf-8", errors="ignore")))
+        except Exception:
+            df = None
+    if df is None:
         if not NEWCAR_ROADMAP.exists():
             return pd.DataFrame()
         df = pd.read_csv(NEWCAR_ROADMAP)
@@ -570,8 +585,15 @@ def show_rank_section(df: pd.DataFrame) -> None:
         st.info("검색 결과가 없습니다. 차량명을 바꾸거나 차급 필터를 전체로 선택해 주세요.")
         return
     st.markdown('<div class="rank-list-head"><span>순위 · 변동</span><span>차량</span><span>모델 · 기준월</span><span>판매/등록대수 · 차급</span><span>공식 문서 · 가격표 검수</span></div>', unsafe_allow_html=True)
-    for _, row in filtered.iterrows():
+    # 첫 화면에는 50개 카드를 한 번에 그리지 않고 10개만 먼저 보여줍니다.
+    # 카드마다 이미지를 인라인으로 심다 보니 초기 HTML이 커져서 느려졌습니다.
+    limit = int(st.session_state.get("rank_limit", 10))
+    for _, row in filtered.head(limit).iterrows():
         show_vehicle_card(row)
+    if len(filtered) > limit:
+        if st.button(f"더 보기 ({len(filtered) - limit}개 남음)"):
+            st.session_state["rank_limit"] = limit + 10
+            st.rerun()
 
 
 def show_pdf_section(df: pd.DataFrame) -> None:
