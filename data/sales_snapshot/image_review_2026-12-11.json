@@ -1,0 +1,40 @@
+{
+  "records": [
+    {
+      "brand": "KGM",
+      "model": "티볼리",
+      "image_url": "https://www.kg-mobility.com/images/od/img-car-tivoli.png",
+      "source_url": "https://www.kg-mobility.com/pr/model/show-room/200000100010007",
+      "sha256": "97d45ae999f26fc37ec9e11b0e3d1e59c2c66840b116b6705b40f24c5f666af1",
+      "width": 240,
+      "height": 160
+    },
+    {
+      "brand": "BMW",
+      "model": "3 Series",
+      "image_url": "https://bmw.scene7.com/is/image/BMW/g20_ice_stage-50-years:16to7?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+      "source_url": "https://www.bmw.co.kr/ko/all-models/3-series/bmw-3-series-sedan/bmw-3-series-sedan.html",
+      "sha256": "f4ffa8a86023d05e8fefd4272355dc0d199f6ac98d076d8422846a0785bd8ad9",
+      "width": 1604,
+      "height": 700
+    },
+    {
+      "brand": "벤츠",
+      "model": "GLE-Class",
+      "image_url": "https://media.oneweb.mercedes-benz.com/images/dynamic/asia/KR/167145/806_056/iris.png?BKGND=9&IMGT=P27&POV=BE030%2CPZM&cp=lNXAeHSGoQ5P9nFlhA8PTA&im=Trim%2Cfuzz%3D.5%2Cpadding%3D120&q=COSY-EU-100-1713d0VXqaSFqtyO67PobzIr3eWsrrCsdRRzwQZgk4ZbMw3SGtGyUtsd2HdcUfp8qXGEuiYJ0l3ItOB2NQObApjTXI5uVfzQC3qXFkzNwTYm7jZ7ohKVFsM%25vqCtTyLRzLyYax7oYrH1Kjrn8wvoboiZUbEM4FGIJTg90gT6PDBLFSeWAtItsd5cxcUfCXuXGEtadJ0lcItOB2a8ObApHixI5usozQC3UC1kzNG%25Km7j0OIhKVBbL%25vqAycyLR5iDYaxC4prH1qJtn8wRTnoiZeIQM6oY2ulJykzNUUnm7jseFhKVzKE%25vq7UTyLRK3RYaxvkJrH18Jtn8wiOboiZ4iYM4FgCrTg9P6n6PKNCZnX2f3SNKL7sd4DkSW9wUwopoL24PvEa2zq7dXrCgQ&uni=m&width=1920",
+      "source_url": "https://www.mercedes-benz.co.kr/passengercars/buy/new-car/product.html/MBDZA7TOCX",
+      "sha256": "279220b15a873745b8663f8e0db5b5143b068635d8f65713d4ae5b942ba15ee2",
+      "width": 1335,
+      "height": 846
+    },
+    {
+      "brand": "렉서스",
+      "model": "All New ES Electric",
+      "image_url": "https://www.lexus.co.kr/assets/img/model/es350e/model-es350e-exterior-1-1.webp?v=1.0.0-20261210083117-500d5c37",
+      "source_url": "https://www.lexus.co.kr/models/ES-350e/",
+      "sha256": "52ed2c41fbecb3f263bab45ced8679877705261d64749dc0838aab6bc08d18ee",
+      "width": 3840,
+      "height": 2160
+    }
+  ]
+}

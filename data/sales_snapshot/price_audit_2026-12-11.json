@@ -1,0 +1,1581 @@
+{
+  "checked_at": "2026-12-11T12:16:00+09:00",
+  "review_scope": "국산 11월·수입 10월 통합 후보 50개; 모델과 가격표의 세대·동력 범위, 별도 PV5 패신저 및 투싼 HEV, 렉서스 대표 문서 구분",
+  "records": [
+    {
+      "rank": 1,
+      "brand": "현대",
+      "model": "디 올 뉴 투싼",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson_price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson_price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson_price.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "98454b199ec1b615f9999bbb23a0b5eea40a4ca37ca56352adf719d7e44f3ad2",
+          "document_bytes": 476146,
+          "http_status": 200,
+          "current_official_content_verified": true
+        },
+        {
+          "field": "catalog_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson-catalog.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson-hybrid_price.pdf",
+          "status": "current",
+          "mutation": "apply_verified_replacement",
+          "replacement_document_content_verified": true,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson-hybrid_price.pdf"
+          ],
+          "verification_detail": "신형 투싼 하이브리드 전용 가격표, 별개 링크.",
+          "document_sha256": "c1aaa891a396a75311cfd3a6bc05077a57ec97957231b73fc60f0409be59b15d",
+          "document_bytes": 481222,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 디 올 뉴 투싼"
+    },
+    {
+      "rank": 2,
+      "brand": "현대",
+      "model": "디 올 뉴 아반떼",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "9d7fa1856ca28cd8b464565edcd625352e92f94bf94175ac317d296c45e565a5",
+          "document_bytes": 859258,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 디 올 뉴 아반떼"
+    },
+    {
+      "rank": 3,
+      "brand": "기아",
+      "model": "스포티지",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sportage.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sportage.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sportage.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "2ba03ef206b34b84f7cf1b8afa06680fadc1d71576e8f27fc7f72325cbbca94e",
+          "document_bytes": 6009645,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 스포티지"
+    },
+    {
+      "rank": 4,
+      "brand": "기아",
+      "model": "쏘렌토",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sorento.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sorento.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sorento.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "c4ee63ac750b133c16714dd280808d95b042233846a3162c3a657927fd2c30e9",
+          "document_bytes": 2901351,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 쏘렌토"
+    },
+    {
+      "rank": 5,
+      "brand": "기아",
+      "model": "셀토스",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_seltos.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_seltos.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_seltos.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "c0f1583c5c71c51563e34edf28b55e12db8cba135dc99df0314cfceedbc7d0ee",
+          "document_bytes": 2199368,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 셀토스"
+    },
+    {
+      "rank": 6,
+      "brand": "테슬라",
+      "model": "Model Y",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.tesla.com/ko_kr/modely/design",
+          "proposed_url": "https://www.tesla.com/ko_kr/modely/design",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.tesla.com/ko_kr/modely/design"
+          ],
+          "verification_detail": "테슬라 공식 한국 구성기 원화 트림별 가격 직접 확인.",
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "테슬라 Model Y"
+    },
+    {
+      "rank": 7,
+      "brand": "기아",
+      "model": "레이",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "4ff9deb543022cc2e328c6bc054656428f115db60432bc5a88f516ec1cae17ce",
+          "document_bytes": 1849130,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 레이"
+    },
+    {
+      "rank": 8,
+      "brand": "기아",
+      "model": "카니발",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_carnival.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_carnival.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_carnival.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "74a962cfff22cdec8e67372d16f18c8c753e045183ca4981aacca6149c015114",
+          "document_bytes": 2120852,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 카니발"
+    },
+    {
+      "rank": 9,
+      "brand": "현대",
+      "model": "쏘나타 디 엣지",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/sonata-2027-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/sonata-2027-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/sonata-2027-price.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "f7cff872ac05ded5100ac50477e8f9d6556204d1f3f543465cf66c840a1936f8",
+          "document_bytes": 664793,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 쏘나타 디 엣지"
+    },
+    {
+      "rank": 10,
+      "brand": "현대",
+      "model": "싼타페",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/santafe-2026-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/santafe-2026-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/santafe-2026-price.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "30a3ca8bed8a18aa44a6b20dd27c22ffaac250983126caad76ff38eec080acb3",
+          "document_bytes": 1033568,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 싼타페"
+    },
+    {
+      "rank": 11,
+      "brand": "현대",
+      "model": "더 뉴 그랜저",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-price.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "a2bf1a6cd6f92e364d0c97b038640c8ecff4f61d64b0b69fbdee2bb38d30b81f",
+          "document_bytes": 1018710,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 더 뉴 그랜저"
+    },
+    {
+      "rank": 12,
+      "brand": "현대",
+      "model": "디 올 뉴 팰리세이드",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/palisade-2027-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/palisade-2027-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/palisade-2027-price.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "cc596c51804fb75b04f5a67aa1174ec0d8ee55c08c33f225a445bb8df0479fe7",
+          "document_bytes": 659989,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 디 올 뉴 팰리세이드"
+    },
+    {
+      "rank": 13,
+      "brand": "벤츠",
+      "model": "E-Class",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261104.pdf",
+          "proposed_url": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf",
+          "status": "current",
+          "mutation": "apply_verified_replacement",
+          "replacement_document_content_verified": true,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf"
+          ],
+          "verification_detail": "벤츠 코리아 2026.12.02 통합 가격표의 E-Class 해당 연식/트림. 기존 카탈로그 별도.",
+          "document_sha256": "6a5a25ab4e07a9ae3153c1866891bdb59361a3715fa37eb593c7edaa1f86623d",
+          "document_bytes": 2454188,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "벤츠 E-Class"
+    },
+    {
+      "rank": 14,
+      "brand": "테슬라",
+      "model": "Model 3",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.tesla.com/ko_kr/model3/design",
+          "proposed_url": "https://www.tesla.com/ko_kr/model3/design",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.tesla.com/ko_kr/model3/design"
+          ],
+          "verification_detail": "테슬라 공식 한국 구성기 원화 트림별 가격 직접 확인.",
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "테슬라 Model 3"
+    },
+    {
+      "rank": 15,
+      "brand": "현대",
+      "model": "포터2",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/porter2-2026-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/porter2-2026-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/porter2-2026-price.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "cf13da6e64e336820e9eb7a56c83325b6b6d553754a1dd8b937396bd21e17584",
+          "document_bytes": 373392,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 포터2"
+    },
+    {
+      "rank": 16,
+      "brand": "제네시스",
+      "model": "GV80",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000072",
+          "proposed_url": "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000072",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000072"
+          ],
+          "verification_detail": "제네시스 공식 다운로드 센터에서 GV80 선택 후 12월 가격표 파일 열림 확인.",
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "제네시스 GV80"
+    },
+    {
+      "rank": 17,
+      "brand": "현대",
+      "model": "코나",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/kona-2027-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/kona-2027-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/kona-2027-price.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "428d965675d6f5c280625ff12d0647277773c18c824fabaae0a404ce6b708379",
+          "document_bytes": 462887,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 코나"
+    },
+    {
+      "rank": 18,
+      "brand": "기아",
+      "model": "K5",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k5.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k5.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k5.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "1585eb369bbc22bf24bc5ec21c5a108fd610d48ecc164394c4a226d2ff7b5fbd",
+          "document_bytes": 1210926,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 K5"
+    },
+    {
+      "rank": 19,
+      "brand": "현대",
+      "model": "버스/트럭",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/kr/ko/c/purchase-guid/catalog",
+          "proposed_url": "https://www.hyundai.com/kr/ko/c/purchase-guid/catalog",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/kr/ko/c/purchase-guid/catalog"
+          ],
+          "verification_detail": "현대 공식 12월 상용 트럭·버스 가격표 모음. 합산 행 전체에 단일 트림 가격을 붙이지 않음.",
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 버스/트럭"
+    },
+    {
+      "rank": 20,
+      "brand": "기아",
+      "model": "EV5",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev5.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev5.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev5.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "91de463e38c0f2f83b560ab562446ba2fea1a71a5af39876ea2b92fafcc63765",
+          "document_bytes": 2528282,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 EV5"
+    },
+    {
+      "rank": 21,
+      "brand": "기아",
+      "model": "봉고 3",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_bongo3.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_bongo3.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_bongo3.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "f9ef6ba2ca9c3a368766817eafef0d03696961ee3547daf59d4fccf1432f3b16",
+          "document_bytes": 744507,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 봉고 3"
+    },
+    {
+      "rank": 22,
+      "brand": "기아",
+      "model": "EV3",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev3.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev3.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev3.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "f42005ba03b4bcd4a699ba74cefb16525f2bc6ead3734abe3bfb9bd4629a4486",
+          "document_bytes": 2041246,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 EV3"
+    },
+    {
+      "rank": 23,
+      "brand": "제네시스",
+      "model": "G80",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000076",
+          "proposed_url": "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000076",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000076"
+          ],
+          "verification_detail": "제네시스 공식 다운로드 센터에서 G80 선택 후 12월 가격표 파일 열림 확인.",
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "제네시스 G80"
+    },
+    {
+      "rank": 24,
+      "brand": "현대",
+      "model": "더 뉴 스타리아",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria_price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria_price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria_price.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "b728a9af300e7307a8b47ad60d6e448ef846b7ac2c44600b0ced52a6abd2eb1c",
+          "document_bytes": 710795,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 더 뉴 스타리아"
+    },
+    {
+      "rank": 25,
+      "brand": "기아",
+      "model": "모닝",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_morning.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_morning.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_morning.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "006c7045c98563fcbad5a7fa29a879d5ea4620ffbe5d1ed71f6bb11a22fe0123",
+          "document_bytes": 1192800,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 모닝"
+    },
+    {
+      "rank": 26,
+      "brand": "제네시스",
+      "model": "GV70",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000119",
+          "proposed_url": "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000119",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000119"
+          ],
+          "verification_detail": "제네시스 공식 다운로드 센터에서 GV70 선택 후 12월 가격표 파일 열림 확인.",
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "제네시스 GV70"
+    },
+    {
+      "rank": 27,
+      "brand": "기아",
+      "model": "K8",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k8.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k8.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k8.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "cde472ea2a5149155aa40752f31d304530d48570dfd0a3a1762a9ef3fdf5d759",
+          "document_bytes": 3629212,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 K8"
+    },
+    {
+      "rank": 28,
+      "brand": "BMW",
+      "model": "5 Series",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_oct2026.pdf.asset.1792129034710.pdf",
+          "proposed_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+          "status": "current",
+          "mutation": "apply_verified_replacement",
+          "replacement_document_content_verified": true,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+          ],
+          "verification_detail": "BMW 코리아 2026년 12월 통합 가격표. 5시리즈 해당 가솔린·디젤·PHEV 항목; i5 별도.",
+          "document_sha256": "6c0ed140cd4302c2e524aad5ccd3d306c257a5278604fb7851a62599e24fb893",
+          "document_bytes": 48015,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "BMW 5 Series"
+    },
+    {
+      "rank": 29,
+      "brand": "현대",
+      "model": "캐스퍼",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://casper.hyundai.com/wcontents/repn-car/catalog/AX08/AX_CASPER_price.pdf",
+          "proposed_url": "https://casper.hyundai.com/wcontents/repn-car/catalog/AX08/AX_CASPER_price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://casper.hyundai.com/wcontents/repn-car/catalog/AX08/AX_CASPER_price.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "1054e01ccf4e52d05af26378a6723ce7610bdc55d062fb79b50a86f6baf17d89",
+          "document_bytes": 390430,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 캐스퍼"
+    },
+    {
+      "rank": 30,
+      "brand": "기아",
+      "model": "니로",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_niro.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_niro.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_niro.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "44ce801063ff0fef71564a1758e7e673a36b1ab62420434b147982fe91f35b24",
+          "document_bytes": 1938266,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 니로"
+    },
+    {
+      "rank": 31,
+      "brand": "기아",
+      "model": "레이 EV",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray-ev.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray-ev.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray-ev.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "c92380e0c2cee46a535263232d0f7b519f7a5c37dc9d898d18904888ffdc25bf",
+          "document_bytes": 1588383,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 레이 EV"
+    },
+    {
+      "rank": 32,
+      "brand": "기아",
+      "model": "PV5",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-cargo.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-cargo.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-cargo.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "88d5912eb4996b661a8a426e2399734f3b561aa72201203c4237dfc5d9c2140d",
+          "document_bytes": 3535101,
+          "http_status": 200,
+          "current_official_content_verified": true
+        },
+        {
+          "field": "catalog_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-passenger.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-passenger.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-passenger.pdf"
+          ],
+          "verification_detail": "공식 PV5 패신저 가격표 별도, 카고와 구분.",
+          "document_sha256": "f48ebd6e12e4d2b2f86108fcec3b9331d344d90c51d2fed41a57b941af5df366",
+          "document_bytes": 7933375,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 PV5"
+    },
+    {
+      "rank": 33,
+      "brand": "르노",
+      "model": "그랑 콜레오스",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.renault.co.kr/upload/asset/price/price_koleos_202611.pdf",
+          "proposed_url": "https://cdn.renault.co.kr/upload/asset/price/price_rkm_202612.pdf",
+          "status": "current",
+          "mutation": "apply_verified_replacement",
+          "replacement_document_content_verified": true,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://cdn.renault.co.kr/upload/asset/price/price_rkm_202612.pdf"
+          ],
+          "verification_detail": "르노코리아 2026년 12월 공식 통합 가격표에서 그랑 콜레오스 HEV·가솔린 항목 확인.",
+          "document_sha256": "1dad52b68ff325e4ab3f26c9e0e12acd3af8c2a37ece2e9f3b243ab54288e6b1",
+          "document_bytes": 2520801,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "르노 그랑 콜레오스"
+    },
+    {
+      "rank": 34,
+      "brand": "르노",
+      "model": "필랑트",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.renault.co.kr/upload/asset/price/price_filante_202611.pdf",
+          "proposed_url": "https://cdn.renault.co.kr/upload/asset/price/price_filante_202612.pdf",
+          "status": "current",
+          "mutation": "apply_verified_replacement",
+          "replacement_document_content_verified": true,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://cdn.renault.co.kr/upload/asset/price/price_filante_202612.pdf"
+          ],
+          "verification_detail": "르노코리아 2026년 12월 르노 필랑트 하이브리드 E-Tech 전용 공식 PDF.",
+          "document_sha256": "5a31473d1692dfbb080ba83e035e12dc017ea89e51fd0a897e11bf823f5ba06b",
+          "document_bytes": 2381727,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "르노 필랑트"
+    },
+    {
+      "rank": 35,
+      "brand": "BMW",
+      "model": "X3",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_oct2026.pdf.asset.1792129034710.pdf",
+          "proposed_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+          "status": "current",
+          "mutation": "apply_verified_replacement",
+          "replacement_document_content_verified": true,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+          ],
+          "verification_detail": "BMW 코리아 2026년 12월 통합 가격표. 뉴 X3 20/30 및 M50 해당 항목; 전기 iX3 별도.",
+          "document_sha256": "6c0ed140cd4302c2e524aad5ccd3d306c257a5278604fb7851a62599e24fb893",
+          "document_bytes": 48015,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "BMW X3"
+    },
+    {
+      "rank": 36,
+      "brand": "BYD",
+      "model": "Dolphin",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.bydauto.kr/purchase/build-my-car/dolphin",
+          "proposed_url": "https://www.bydauto.kr/purchase/build-my-car/dolphin",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.bydauto.kr/purchase/build-my-car/dolphin"
+          ],
+          "verification_detail": "BYD 코리아 견적 페이지의 Dolphin/Active 두 트림 및 공식 모델 가격 페이지를 교차 확인.",
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "BYD Dolphin"
+    },
+    {
+      "rank": 37,
+      "brand": "KGM",
+      "model": "티볼리",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kg-mobility.com/attached/contents/display/file/2000001000100070004/20261130153946230_Ap5hm0.pdf",
+          "proposed_url": "https://www.kg-mobility.com/attached/contents/display/file/2000001000100070004/20261130153946230_Ap5hm0.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kg-mobility.com/attached/contents/display/file/2000001000100070004/20261130153946230_Ap5hm0.pdf"
+          ],
+          "verification_detail": "KGM 공식 더 뉴 티볼리 가솔린 가격표. 1.6 및 1.5 터보 포함, LPG는 별도.",
+          "document_sha256": "54385a918e91a5c335ee1c165fe996340e61dcaad9e2bdfaa3dccbc44f515062",
+          "document_bytes": 790919,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "KGM 티볼리"
+    },
+    {
+      "rank": 38,
+      "brand": "현대",
+      "model": "베뉴",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/venue-2027-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/venue-2027-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/venue-2027-price.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "2b40b577183ae120591d55250f27f2eddeb36578d964e963dba8f5c0984962a1",
+          "document_bytes": 812754,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 베뉴"
+    },
+    {
+      "rank": 39,
+      "brand": "KGM",
+      "model": "무쏘",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20260930235631587_DTUhhe.pdf",
+          "proposed_url": "https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261031233118579_n4Nisd.pdf",
+          "status": "current",
+          "mutation": "apply_verified_replacement",
+          "replacement_document_content_verified": true,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261031233118579_n4Nisd.pdf"
+          ],
+          "verification_detail": "KGM 공식 무쏘 가격표. 10월 31일 게시 파일에서 가솔린·디젤 및 데크 선택 확인. 무쏘 EV와 별도.",
+          "document_sha256": "6df0651824a43372f79dba5b5befd1528b6a3ceafe64201bd213dba8673cedc0",
+          "document_bytes": 1865895,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "KGM 무쏘"
+    },
+    {
+      "rank": 40,
+      "brand": "벤츠",
+      "model": "The New S-Class",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261104.pdf",
+          "proposed_url": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf",
+          "status": "current",
+          "mutation": "apply_verified_replacement",
+          "replacement_document_content_verified": true,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf"
+          ],
+          "verification_detail": "벤츠 코리아 2026.12.02 통합 가격표. 신형 S-Class 해당 연식 항목, 마이바흐 별도.",
+          "document_sha256": "6a5a25ab4e07a9ae3153c1866891bdb59361a3715fa37eb593c7edaa1f86623d",
+          "document_bytes": 2454188,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "벤츠 The New S-Class"
+    },
+    {
+      "rank": 41,
+      "brand": "BMW",
+      "model": "X5",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_oct2026.pdf.asset.1792129034710.pdf",
+          "proposed_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+          "status": "current",
+          "mutation": "apply_verified_replacement",
+          "replacement_document_content_verified": true,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+          ],
+          "verification_detail": "BMW 코리아 2026년 12월 통합 가격표. 해당 X5 가솔린·디젤·PHEV 트림 확인; 세부 연식은 공식 견적 확인.",
+          "document_sha256": "6c0ed140cd4302c2e524aad5ccd3d306c257a5278604fb7851a62599e24fb893",
+          "document_bytes": 48015,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "BMW X5"
+    },
+    {
+      "rank": 42,
+      "brand": "쉐보레",
+      "model": "트랙스 크로스오버",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/finance/type-price/2026/12-pdfs/2026%EB%85%84-11%EC%9B%94-%EC%A0%84%EC%B0%A8%EC%A2%85-%EA%B0%80%EA%B2%A9%ED%91%9C.pdf",
+          "proposed_url": "https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/finance/type-price/2026/13-pdfs/2026%EB%85%84-12%EC%9B%94-%EC%A0%84%EC%B0%A8%EC%A2%85-%EA%B0%80%EA%B2%A9%ED%91%9C.pdf",
+          "status": "current",
+          "mutation": "apply_verified_replacement",
+          "replacement_document_content_verified": true,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/finance/type-price/2026/13-pdfs/2026%EB%85%84-12%EC%9B%94-%EC%A0%84%EC%B0%A8%EC%A2%85-%EA%B0%80%EA%B2%A9%ED%91%9C.pdf"
+          ],
+          "verification_detail": "쉐보레 2026년 12월 공식 통합 가격표의 2026 트랙스 크로스오버 항목.",
+          "document_sha256": "4261c84006c8a163d7cc26318ee80d7660623f9b781b7015cb8972848e24052d",
+          "document_bytes": 3436985,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "쉐보레 트랙스 크로스오버"
+    },
+    {
+      "rank": 43,
+      "brand": "벤츠",
+      "model": "GLC-Class",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261104.pdf",
+          "proposed_url": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf",
+          "status": "current",
+          "mutation": "apply_verified_replacement",
+          "replacement_document_content_verified": true,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf"
+          ],
+          "verification_detail": "벤츠 코리아 2026.12.02 통합 가격표. 내연기관 GLC 해당 연식의 SUV·쿠페 항목; 전기 GLC와 별도.",
+          "document_sha256": "6a5a25ab4e07a9ae3153c1866891bdb59361a3715fa37eb593c7edaa1f86623d",
+          "document_bytes": 2454188,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "벤츠 GLC-Class"
+    },
+    {
+      "rank": 44,
+      "brand": "현대",
+      "model": "아이오닉 9",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/ioniq9-2027-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/ioniq9-2027-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/ioniq9-2027-price.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "0f53fe2797ef515c23f4cc414e0ca7236500618218676ef40fd41adb1f65b770",
+          "document_bytes": 844441,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 아이오닉 9"
+    },
+    {
+      "rank": 45,
+      "brand": "BMW",
+      "model": "3 Series",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+          "proposed_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+          ],
+          "verification_detail": "BMW 코리아 12월 가격표의 G20/G21 해당 항목. 대표 이미지는 G20 세단; 투어링 구분.",
+          "document_sha256": "6c0ed140cd4302c2e524aad5ccd3d306c257a5278604fb7851a62599e24fb893",
+          "document_bytes": 48015,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "BMW 3 Series"
+    },
+    {
+      "rank": 46,
+      "brand": "기아",
+      "model": "EV4",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev4.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev4.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev4.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "94d88828376f6e4d1a875bb18ad3e091ad6d12dc15945af446bb4f99158494a3",
+          "document_bytes": 1635971,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 EV4"
+    },
+    {
+      "rank": 47,
+      "brand": "벤츠",
+      "model": "GLE-Class",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf",
+          "proposed_url": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf"
+          ],
+          "verification_detail": "벤츠 코리아 12월 통합 가격표. GLE SUV·쿠페의 해당 연식 항목 사용; 대표 사진·공식 안내는 GLE 350 4MATIC SUV.",
+          "document_sha256": "6a5a25ab4e07a9ae3153c1866891bdb59361a3715fa37eb593c7edaa1f86623d",
+          "document_bytes": 2454188,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "벤츠 GLE-Class"
+    },
+    {
+      "rank": 48,
+      "brand": "렉서스",
+      "model": "All New ES Electric",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.lexus.co.kr/models/ES-350e/",
+          "proposed_url": "https://www.lexus.co.kr/models/ES-350e/",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.lexus.co.kr/models/ES-350e/"
+          ],
+          "verification_detail": "ES 350e/500e 전기차 합산. 첫 링크는 대표 ES 350e 가격·제원, 두 번째는 ES 500e 공식 가격·제원. ES 350h 하이브리드와 별도.",
+          "verification_scope": "공식 웹페이지의 국내 가격·제원을 웹 인덱스 본문에서 확인. 자동 접근은 제한되므로 HTTP 200을 추정하지 않음.",
+          "current_official_content_verified": true
+        },
+        {
+          "field": "catalog_url",
+          "existing_url": "https://www.lexus.co.kr/models/ES-500e/",
+          "proposed_url": "https://www.lexus.co.kr/models/ES-500e/",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.lexus.co.kr/models/ES-500e/"
+          ],
+          "verification_detail": "ES 500e 공식 별도 가격 및 모델 제원.",
+          "verification_scope": "공식 웹페이지의 국내 가격·제원을 웹 인덱스 본문에서 확인. 자동 접근은 제한되므로 HTTP 200을 추정하지 않음.",
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "렉서스 All New ES Electric"
+    },
+    {
+      "rank": 49,
+      "brand": "현대",
+      "model": "스타리아 일렉트릭",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria-electric_price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria-electric_price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria-electric_price.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "f60bf114a14352fde645abb814920d609dd411f7038af9b72fd73d54f200e6ac",
+          "document_bytes": 497944,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "현대 스타리아 일렉트릭"
+    },
+    {
+      "rank": 50,
+      "brand": "기아",
+      "model": "EV6",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev6.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev6.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-11T12:16:00+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev6.pdf"
+          ],
+          "verification_detail": "최종 링크의 모델과 트림/가격 항목 확인.",
+          "document_sha256": "eed7de3dfb70ed8ab3648265be4fb3245011f9cdaaa8689931a6080788da6e6b",
+          "document_bytes": 1358796,
+          "http_status": 200,
+          "current_official_content_verified": true
+        }
+      ],
+      "vehicle": "기아 EV6"
+    }
+  ],
+  "changes": [
+    {
+      "brand": "현대",
+      "model": "디 올 뉴 투싼",
+      "field": "catalog_url",
+      "old": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson-catalog.pdf",
+      "new": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson-hybrid_price.pdf",
+      "evidence_urls": [
+        "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson-hybrid_price.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "현대",
+      "model": "디 올 뉴 투싼",
+      "field": "note",
+      "old": "공식 가격표 및 카탈로그; Fifth generation, full model change launched 2026-10-21; distinct from previous Tucson 4592.",
+      "new": "공식 가격표 및 카탈로그; Fifth generation, full model change launched 2026-10-21; distinct from previous Tucson 4592. 공식 가솔린·하이브리드 가격표를 각각 연결.",
+      "evidence_urls": [
+        "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson_price.pdf",
+        "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson-hybrid_price.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "벤츠",
+      "model": "E-Class",
+      "field": "price_url",
+      "old": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261104.pdf",
+      "new": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf",
+      "evidence_urls": [
+        "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "벤츠",
+      "model": "E-Class",
+      "field": "note",
+      "old": "벤츠 코리아 공식 2026년 11월 4일 통합 가격표(E-Class MY26·MY27 구분). 카탈로그는 2026년 4월 24일·MY26 기준.",
+      "new": "벤츠 코리아 2026.12.02 통합 가격표의 E-Class 해당 연식/트림. 기존 카탈로그 별도.",
+      "evidence_urls": [
+        "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "BMW",
+      "model": "5 Series",
+      "field": "price_url",
+      "old": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_oct2026.pdf.asset.1792129034710.pdf",
+      "new": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+      "evidence_urls": [
+        "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "BMW",
+      "model": "5 Series",
+      "field": "note",
+      "old": "BMW 코리아 공식 홈페이지에 게시된 2026년 10월 통합 가격표; 5 Series 적용 확인 (2026-11-03)",
+      "new": "BMW 코리아 2026년 12월 통합 가격표. 5시리즈 해당 가솔린·디젤·PHEV 항목; i5 별도.",
+      "evidence_urls": [
+        "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "르노",
+      "model": "그랑 콜레오스",
+      "field": "price_url",
+      "old": "https://www.renault.co.kr/upload/asset/price/price_koleos_202611.pdf",
+      "new": "https://cdn.renault.co.kr/upload/asset/price/price_rkm_202612.pdf",
+      "evidence_urls": [
+        "https://cdn.renault.co.kr/upload/asset/price/price_rkm_202612.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "르노",
+      "model": "그랑 콜레오스",
+      "field": "note",
+      "old": "르노코리아 공식 2026년 11월 가격표 확인 (2026-11-03); 카탈로그는 2026년 10월 링크 유지, 11월판 본문 검증 대기",
+      "new": "르노코리아 2026년 12월 공식 통합 가격표에서 그랑 콜레오스 HEV·가솔린 항목 확인.",
+      "evidence_urls": [
+        "https://cdn.renault.co.kr/upload/asset/price/price_rkm_202612.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "르노",
+      "model": "필랑트",
+      "field": "price_url",
+      "old": "https://www.renault.co.kr/upload/asset/price/price_filante_202611.pdf",
+      "new": "https://cdn.renault.co.kr/upload/asset/price/price_filante_202612.pdf",
+      "evidence_urls": [
+        "https://cdn.renault.co.kr/upload/asset/price/price_filante_202612.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "르노",
+      "model": "필랑트",
+      "field": "note",
+      "old": "르노코리아 공식 현재 다운로드 목록의 2026년 11월 가격표(2026-11-12 확인); 카탈로그는 2026년 10월 기존 링크 유지.",
+      "new": "르노코리아 2026년 12월 르노 필랑트 하이브리드 E-Tech 전용 공식 PDF.",
+      "evidence_urls": [
+        "https://cdn.renault.co.kr/upload/asset/price/price_filante_202612.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "BMW",
+      "model": "X3",
+      "field": "price_url",
+      "old": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_oct2026.pdf.asset.1792129034710.pdf",
+      "new": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+      "evidence_urls": [
+        "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "BMW",
+      "model": "X3",
+      "field": "note",
+      "old": "BMW 코리아 공식 홈페이지에 게시된 2026년 10월 통합 가격표; 신형 X3 적용 확인 (2026-11-03)",
+      "new": "BMW 코리아 2026년 12월 통합 가격표. 뉴 X3 20/30 및 M50 해당 항목; 전기 iX3 별도.",
+      "evidence_urls": [
+        "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "KGM",
+      "model": "무쏘",
+      "field": "price_url",
+      "old": "https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20260930235631587_DTUhhe.pdf",
+      "new": "https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261031233118579_n4Nisd.pdf",
+      "evidence_urls": [
+        "https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261031233118579_n4Nisd.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "KGM",
+      "model": "무쏘",
+      "field": "note",
+      "old": "KGM 공식 무쏘 가격표·카탈로그; 2026년 10월 게시본, 가솔린·디젤/스탠다드·롱데크 선택 확인 (2026-10-02)",
+      "new": "KGM 공식 무쏘 가격표. 10월 31일 게시 파일에서 가솔린·디젤 및 데크 선택 확인. 무쏘 EV와 별도.",
+      "evidence_urls": [
+        "https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261031233118579_n4Nisd.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "벤츠",
+      "model": "The New S-Class",
+      "field": "price_url",
+      "old": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261104.pdf",
+      "new": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf",
+      "evidence_urls": [
+        "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "벤츠",
+      "model": "The New S-Class",
+      "field": "note",
+      "old": "벤츠 코리아 공식 2026년 11월 4일 통합 가격표의 S-Class MY27 및 기존 2027 신형 전용 카탈로그(2026-10-12 검증). 구형·마이바흐와 구분.",
+      "new": "벤츠 코리아 2026.12.02 통합 가격표. 신형 S-Class 해당 연식 항목, 마이바흐 별도.",
+      "evidence_urls": [
+        "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "BMW",
+      "model": "X5",
+      "field": "price_url",
+      "old": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_oct2026.pdf.asset.1792129034710.pdf",
+      "new": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+      "evidence_urls": [
+        "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "BMW",
+      "model": "X5",
+      "field": "note",
+      "old": "BMW 코리아 공식 홈페이지 현 게시본인 2026년 10월 통합 가격표; G05 LCI X5 적용 확인 (2026-11-12). 추가 자료는 공식 모델·기술제원 웹페이지이며 PDF가 아닙니다.",
+      "new": "BMW 코리아 2026년 12월 통합 가격표. 해당 X5 가솔린·디젤·PHEV 트림 확인; 세부 연식은 공식 견적 확인.",
+      "evidence_urls": [
+        "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "쉐보레",
+      "model": "트랙스 크로스오버",
+      "field": "price_url",
+      "old": "https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/finance/type-price/2026/12-pdfs/2026%EB%85%84-11%EC%9B%94-%EC%A0%84%EC%B0%A8%EC%A2%85-%EA%B0%80%EA%B2%A9%ED%91%9C.pdf",
+      "new": "https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/finance/type-price/2026/13-pdfs/2026%EB%85%84-12%EC%9B%94-%EC%A0%84%EC%B0%A8%EC%A2%85-%EA%B0%80%EA%B2%A9%ED%91%9C.pdf",
+      "evidence_urls": [
+        "https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/finance/type-price/2026/13-pdfs/2026%EB%85%84-12%EC%9B%94-%EC%A0%84%EC%B0%A8%EC%A2%85-%EA%B0%80%EA%B2%A9%ED%91%9C.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "쉐보레",
+      "model": "트랙스 크로스오버",
+      "field": "note",
+      "old": "쉐보레 공식 2026년 11월 전차종 가격표; 트랙스 크로스오버 2026 수록 확인 (2026-11-03)",
+      "new": "쉐보레 2026년 12월 공식 통합 가격표의 2026 트랙스 크로스오버 항목.",
+      "evidence_urls": [
+        "https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/finance/type-price/2026/13-pdfs/2026%EB%85%84-12%EC%9B%94-%EC%A0%84%EC%B0%A8%EC%A2%85-%EA%B0%80%EA%B2%A9%ED%91%9C.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "벤츠",
+      "model": "GLC-Class",
+      "field": "price_url",
+      "old": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261104.pdf",
+      "new": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf",
+      "evidence_urls": [
+        "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    },
+    {
+      "brand": "벤츠",
+      "model": "GLC-Class",
+      "field": "note",
+      "old": "벤츠 코리아 공식 2026년 11월 4일 통합 가격표(MY26·MY27 구분); 카탈로그는 공식 최신 연결본인 2026년 4월 24일·MY26 기준 (2026-11-12 확인).",
+      "new": "벤츠 코리아 2026.12.02 통합 가격표. 내연기관 GLC 해당 연식의 SUV·쿠페 항목; 전기 GLC와 별도.",
+      "evidence_urls": [
+        "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf"
+      ],
+      "checked_at": "2026-12-11T12:16:00+09:00"
+    }
+  ],
+  "preceding_link_status": {
+    "rows": 91,
+    "records_sha256": "d8dd5c83ca2433f7e885b6dfc42d6204f38bc94547e80fa09c9d1eb169cc4955"
+  }
+}

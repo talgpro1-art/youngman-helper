@@ -1,0 +1,133 @@
+{
+  "publication_ready": true,
+  "models": [
+    {
+      "brand": "KGM",
+      "model": "티볼리",
+      "vehicle": "KGM 티볼리",
+      "segment": "SUV",
+      "powertrain": "가솔린",
+      "target_tag": "영업 참고",
+      "price_url": "https://www.kg-mobility.com/attached/contents/display/file/2000001000100070004/20261130153946230_Ap5hm0.pdf",
+      "catalog_url": "https://www.kg-mobility.com/attached/contents/display/file/2000001000100070004/20260530222042959_JzT5Eu.pdf",
+      "image_url": "https://www.kg-mobility.com/images/od/img-car-tivoli.png",
+      "image_source_url": "https://www.kg-mobility.com/pr/model/show-room/200000100010007",
+      "image_source_type": "official_site",
+      "image_review_status": "approved",
+      "image_file": "assets/cars/tivoli-2026-12.webp",
+      "note": "KGM 공식 더 뉴 티볼리 가솔린 가격표. 1.6 및 1.5 터보 포함, LPG는 별도.",
+      "source_model_url": "https://auto.danawa.com/newcar/?Work=estimate&Model=4545",
+      "generation": "더 뉴 티볼리, 2026년형",
+      "document_verification": "KGM 공식 더 뉴 티볼리 가솔린 가격표. 1.6 및 1.5 터보 포함, LPG는 별도.",
+      "image_verified": true,
+      "image_identity": "더 뉴 티볼리, 2026년형",
+      "verified_assets": [
+        {
+          "url": "https://www.kg-mobility.com/images/od/img-car-tivoli.png",
+          "sha256": "97d45ae999f26fc37ec9e11b0e3d1e59c2c66840b116b6705b40f24c5f666af1",
+          "bytes": 23539,
+          "dimensions": [
+            240,
+            160
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "BMW",
+      "model": "3 Series",
+      "vehicle": "BMW 3 Series",
+      "segment": "세단",
+      "powertrain": "가솔린/디젤",
+      "target_tag": "영업 참고",
+      "price_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+      "catalog_url": "https://www.bmw.co.kr/ko/all-models/3-series/bmw-3-series-sedan/bmw-3-series-sedan.html",
+      "image_url": "https://bmw.scene7.com/is/image/BMW/g20_ice_stage-50-years:16to7?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+      "image_source_url": "https://www.bmw.co.kr/ko/all-models/3-series/bmw-3-series-sedan/bmw-3-series-sedan.html",
+      "image_source_type": "official_site",
+      "image_review_status": "approved",
+      "image_file": "assets/cars/bmw3-2026-12.webp",
+      "note": "BMW 코리아 12월 가격표의 G20/G21 해당 항목. 대표 이미지는 G20 세단; 투어링 구분.",
+      "source_model_url": "https://auto.danawa.com/newcar/?Work=estimate&Model=4650",
+      "generation": "G20 세단 / G21 투어링",
+      "document_verification": "BMW 코리아 12월 가격표의 G20/G21 해당 항목. 대표 이미지는 G20 세단; 투어링 구분.",
+      "image_verified": true,
+      "image_identity": "G20 세단 / G21 투어링",
+      "verified_assets": [
+        {
+          "url": "https://bmw.scene7.com/is/image/BMW/g20_ice_stage-50-years:16to7?fmt=webp-alpha&wid=2560&fit=constrain%2C1",
+          "sha256": "f4ffa8a86023d05e8fefd4272355dc0d199f6ac98d076d8422846a0785bd8ad9",
+          "bytes": 70670,
+          "dimensions": [
+            1604,
+            700
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "벤츠",
+      "model": "GLE-Class",
+      "vehicle": "벤츠 GLE-Class",
+      "segment": "SUV",
+      "powertrain": "가솔린/디젤",
+      "target_tag": "영업 참고",
+      "price_url": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf",
+      "catalog_url": "https://www.mercedes-benz.co.kr/passengercars/buy/new-car/product.html/MBDZA7TOCX",
+      "image_url": "https://media.oneweb.mercedes-benz.com/images/dynamic/asia/KR/167145/806_056/iris.png?BKGND=9&IMGT=P27&POV=BE030%2CPZM&cp=lNXAeHSGoQ5P9nFlhA8PTA&im=Trim%2Cfuzz%3D.5%2Cpadding%3D120&q=COSY-EU-100-1713d0VXqaSFqtyO67PobzIr3eWsrrCsdRRzwQZgk4ZbMw3SGtGyUtsd2HdcUfp8qXGEuiYJ0l3ItOB2NQObApjTXI5uVfzQC3qXFkzNwTYm7jZ7ohKVFsM%25vqCtTyLRzLyYax7oYrH1Kjrn8wvoboiZUbEM4FGIJTg90gT6PDBLFSeWAtItsd5cxcUfCXuXGEtadJ0lcItOB2a8ObApHixI5usozQC3UC1kzNG%25Km7j0OIhKVBbL%25vqAycyLR5iDYaxC4prH1qJtn8wRTnoiZeIQM6oY2ulJykzNUUnm7jseFhKVzKE%25vq7UTyLRK3RYaxvkJrH18Jtn8wiOboiZ4iYM4FgCrTg9P6n6PKNCZnX2f3SNKL7sd4DkSW9wUwopoL24PvEa2zq7dXrCgQ&uni=m&width=1920",
+      "image_source_url": "https://www.mercedes-benz.co.kr/passengercars/buy/new-car/product.html/MBDZA7TOCX",
+      "image_source_type": "official_site",
+      "image_review_status": "approved",
+      "image_file": "assets/cars/gle-2026-12.webp",
+      "note": "벤츠 코리아 12월 통합 가격표. GLE SUV·쿠페의 해당 연식 항목 사용; 대표 사진·공식 안내는 GLE 350 4MATIC SUV.",
+      "source_model_url": "https://auto.danawa.com/newcar/?Work=estimate&Model=4471",
+      "generation": "W167/V167 SUV · C167 쿠페(해당 세대)",
+      "document_verification": "벤츠 코리아 12월 통합 가격표. GLE SUV·쿠페의 해당 연식 항목 사용; 대표 사진·공식 안내는 GLE 350 4MATIC SUV.",
+      "image_verified": true,
+      "image_identity": "W167/V167 SUV · C167 쿠페(해당 세대)",
+      "verified_assets": [
+        {
+          "url": "https://media.oneweb.mercedes-benz.com/images/dynamic/asia/KR/167145/806_056/iris.png?BKGND=9&IMGT=P27&POV=BE030%2CPZM&cp=lNXAeHSGoQ5P9nFlhA8PTA&im=Trim%2Cfuzz%3D.5%2Cpadding%3D120&q=COSY-EU-100-1713d0VXqaSFqtyO67PobzIr3eWsrrCsdRRzwQZgk4ZbMw3SGtGyUtsd2HdcUfp8qXGEuiYJ0l3ItOB2NQObApjTXI5uVfzQC3qXFkzNwTYm7jZ7ohKVFsM%25vqCtTyLRzLyYax7oYrH1Kjrn8wvoboiZUbEM4FGIJTg90gT6PDBLFSeWAtItsd5cxcUfCXuXGEtadJ0lcItOB2a8ObApHixI5usozQC3UC1kzNG%25Km7j0OIhKVBbL%25vqAycyLR5iDYaxC4prH1qJtn8wRTnoiZeIQM6oY2ulJykzNUUnm7jseFhKVzKE%25vq7UTyLRK3RYaxvkJrH18Jtn8wiOboiZ4iYM4FgCrTg9P6n6PKNCZnX2f3SNKL7sd4DkSW9wUwopoL24PvEa2zq7dXrCgQ&uni=m&width=1920",
+          "sha256": "279220b15a873745b8663f8e0db5b5143b068635d8f65713d4ae5b942ba15ee2",
+          "bytes": 388333,
+          "dimensions": [
+            1335,
+            846
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "렉서스",
+      "model": "All New ES Electric",
+      "vehicle": "렉서스 All New ES Electric",
+      "segment": "세단",
+      "powertrain": "전기",
+      "target_tag": "영업 참고",
+      "price_url": "https://www.lexus.co.kr/models/ES-350e/",
+      "catalog_url": "https://www.lexus.co.kr/models/ES-500e/",
+      "image_url": "https://www.lexus.co.kr/assets/img/model/es350e/model-es350e-exterior-1-1.webp?v=1.0.0-20261210083117-500d5c37",
+      "image_source_url": "https://www.lexus.co.kr/models/ES-350e/",
+      "image_source_type": "official_site",
+      "image_review_status": "approved",
+      "image_file": "assets/cars/lexus-2026-12.webp",
+      "note": "ES 350e/500e 전기차 합산. 첫 링크는 대표 ES 350e 가격·제원, 두 번째는 ES 500e 공식 가격·제원. ES 350h 하이브리드와 별도.",
+      "source_model_url": "https://auto.danawa.com/newcar/?Work=estimate&Model=4838",
+      "generation": "2027 All-New ES BEV",
+      "document_verification": "ES 350e/500e 전기차 합산. 첫 링크는 대표 ES 350e 가격·제원, 두 번째는 ES 500e 공식 가격·제원. ES 350h 하이브리드와 별도.",
+      "image_verified": true,
+      "image_identity": "2027 All-New ES BEV",
+      "verified_assets": [
+        {
+          "url": "https://www.lexus.co.kr/assets/img/model/es350e/model-es350e-exterior-1-1.webp?v=1.0.0-20261210083117-500d5c37",
+          "sha256": "52ed2c41fbecb3f263bab45ced8679877705261d64749dc0838aab6bc08d18ee",
+          "bytes": 584190,
+          "dimensions": [
+            3840,
+            2160
+          ]
+        }
+      ]
+    }
+  ]
+}

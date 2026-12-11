@@ -1,6 +1,7 @@
 """Offline Streamlit smoke tests for the published TOP50 data and entrant cards."""
 from pathlib import Path
 import json
+from html import unescape
 import unittest
 from unittest.mock import patch
 
@@ -35,22 +36,22 @@ class AppSalesTests(unittest.TestCase):
         cards = [item.value for item in self.app.markdown if '<article class="vehicle-card"' in item.value]
         self.assertEqual(len(cards), 50)
         self.assertEqual(master['rank'].tolist(), list(range(1, 51)))
-        self.assertEqual(set(master.source_period), {'국산 2026-10', '수입 2026-10'})
+        self.assertEqual(set(master.source_period), {'국산 2026-11', '수입 2026-10'})
         for card, (_, row) in zip(cards, master.iterrows()):
             self.assertIn(f'aria-label="{row["rank"]}위 {row.vehicle}"', card)
             self.assertIn(row.source_period, card)
             self.assertIn(str(row.units_sold), card)
-        self.assertIn('벤츠 GLC-Class', cards[-1])
+        self.assertIn('기아 EV6', cards[-1])
         captions = '\n'.join(item.value for item in self.app.caption)
-        self.assertNotIn('국산·수입 기준월이 다른', captions)
+        self.assertIn('국산·수입 기준월이 다른', captions)
         self.assertIn('이전 앱 반영 순위 대비', captions)
         markdown = '\n'.join(item.value for item in self.app.markdown)
-        for name, rank in [('BMW X5', 49), ('벤츠 GLC-Class', 50)]:
+        for name, rank in [('KGM 티볼리', 37), ('BMW 3 Series', 45), ('벤츠 GLE-Class', 47), ('렉서스 All New ES Electric', 48)]:
             row = master.loc[master.vehicle.eq(name)].iloc[0]
             self.assertEqual((row['rank'], row['rank_change']), (rank, 'NEW'))
             self.assertIn(name, markdown)
         sclass = master.loc[master.model.eq('The New S-Class')].iloc[0]
-        self.assertEqual((sclass['rank'], sclass.rank_change), (46, '▼6'))
+        self.assertEqual((sclass['rank'], sclass.rank_change), (40, '▲6'))
         self.assertIn('5,508', markdown)
         self.assertIn('3,683', markdown)
 
@@ -65,7 +66,10 @@ class AppSalesTests(unittest.TestCase):
             expected = master.loc[master.model.eq(model)].iloc[0]
             markdown = '\n'.join(item.value for item in self.app.markdown)
             self.assertIn(expected.price_url.replace('&', '&amp;'), markdown)
-            self.assertIn(expected.image_url.replace('&', '&amp;'), markdown)
+            if expected.image_file:
+                self.assertIn('data:image/webp;base64,', markdown)
+            else:
+                self.assertIn(expected.image_url.replace('&', '&amp;'), markdown)
             self.app.text_input[0].set_value('')
             self.app.text_input[1].set_value('')
             self.run_app()
@@ -100,7 +104,7 @@ class AppSalesTests(unittest.TestCase):
         preview = next(item.value for item in self.app.markdown if 'class="updates-preview"' in item.value)
         notifications = json.loads((ROOT / 'data/notifications.json').read_text())[:5]
         selected = next((item for item in notifications if item.get('source') == 'price_link_checker'), notifications[0])
-        self.assertIn(selected['title'], preview)
+        self.assertIn(selected['title'], unescape(preview))
         self.assertIn(selected['date'], preview)
         self.assertIn('data-preview="roadmap"', preview)
         self.assertIn('소식 전체보기', self.app.expander[0].label)

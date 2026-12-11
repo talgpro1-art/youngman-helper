@@ -113,8 +113,8 @@ class PriceAuditUpdateTests(unittest.TestCase):
 
 
 class CurrentPriceAuditUpdateTests(unittest.TestCase):
-    audit_path = SNAPSHOT / 'price_audit_2026-11-12.json'
-    baseline_path = SNAPSHOT / 'history/vehicle_master_before_2026-11-12-price-audit.csv'
+    audit_path = SNAPSHOT / 'price_audit_2026-12-11.json'
+    baseline_path = SNAPSHOT / 'history/vehicle_master_before_2026-12-11-price-audit.csv'
     master_path = SNAPSHOT.parents[1] / 'vehicle_master.csv'
 
     def test_complete_current_coverage_and_exact_changes(self):
@@ -122,15 +122,15 @@ class CurrentPriceAuditUpdateTests(unittest.TestCase):
         before, after = frame(self.baseline_path), frame(self.master_path)
         self.assertEqual(before.index.tolist(), after.index.tolist())
         self.assertEqual(before.columns.tolist(), after.columns.tolist())
-        self.assertEqual(len(audit['records']), 52)
+        self.assertEqual(len(audit['records']), 50)
         self.assertEqual(sum(len(r['links']) for r in audit['records']), 53)
         records = [r for r in audit['records'] if r['scope'] == 'candidate_top50']
         self.assertEqual(len(records), 50)
         self.assertEqual({(r['brand'], r['model']) for r in records}, set(after.index))
         expected = {(c['brand'], c['model'], c['field']) for c in audit['changes']}
         self.assertEqual(len(expected), len(audit['changes']))
-        expected_models = {('벤츠', 'E-Class'), ('벤츠', 'The New S-Class'), ('르노', '아르카나'), ('르노', '필랑트')}
-        self.assertEqual(expected, {(*key, field) for key in expected_models for field in ['price_url', 'note']})
+        expected_models = {('벤츠', 'E-Class'), ('벤츠', 'The New S-Class'), ('벤츠', 'GLC-Class'), ('BMW','5 Series'), ('BMW','X3'), ('BMW','X5'), ('르노', '그랑 콜레오스'), ('르노', '필랑트'), ('KGM', '무쏘'), ('쉐보레','트랙스 크로스오버')}
+        self.assertEqual(expected, {(*key, field) for key in expected_models for field in ['price_url', 'note']} | {('현대','디 올 뉴 투싼','catalog_url'), ('현대','디 올 뉴 투싼','note')})
         self.assertTrue(all(field in {'price_url', 'catalog_url', 'note'} for _, _, field in expected))
         actual = {(*key, col) for key in before.index for col in before.columns if before.loc[key, col] != after.loc[key, col]}
         self.assertEqual(actual, expected)
@@ -151,26 +151,28 @@ class CurrentPriceAuditUpdateTests(unittest.TestCase):
     def test_link_history_preserved_and_new_checks_match_exact_evidence(self):
         with (self.master_path.parent / 'data/link_status.csv').open(encoding='utf-8-sig', newline='') as stream:
             rows = list(csv.DictReader(stream))
-        self.assertEqual(len(rows), 101)
-        original = json.dumps(rows[:90], sort_keys=True, ensure_ascii=False).encode()
-        self.assertEqual(hashlib.sha256(original).hexdigest(), '8bc228c65ae0a80bd7674d6256877cf735b2d36e180935a55a6c0fb13d0a1924')
-        added = rows[90:]
-        self.assertEqual({r['model'] for r in added}, {'Model Y', 'Model 3', 'E-Class', '5 Series', 'X3', 'The New S-Class', 'X5', 'GLC-Class', '아르카나', '그랑 콜레오스', '필랑트'})
-        self.assertEqual(len({(r['vehicle'], r['url']) for r in added}), 11)
         audit = json.loads(self.audit_path.read_text())
+        prior = audit['preceding_link_status']
+        count = prior['rows']
+        original = json.dumps(rows[:count], sort_keys=True, ensure_ascii=False).encode()
+        self.assertEqual(hashlib.sha256(original).hexdigest(), prior['records_sha256'])
+        added = rows[count:]
+        self.assertEqual(len(added), 53)
+        self.assertEqual(len({(r['vehicle'], r['url']) for r in added}), 53)
         master = frame(self.master_path)
         for row in added:
             current = master.loc[(row['brand'], row['model'])]
-            self.assertEqual(row['url'], current.price_url)
+            field = 'price_url' if row['doc_type'] == '가격표' else 'catalog_url'
+            self.assertEqual(row['url'], current[field])
             self.assertEqual(row['vehicle'], current.vehicle)
             self.assertEqual(int(row['rank']), int(current['rank']))
             self.assertEqual(row['checked_at'], audit['checked_at'])
             record = next(r for r in audit['records'] if r['vehicle'] == row['vehicle'])
-            link = next(l for l in record['links'] if l['field'] == 'price_url' and l['proposed_url'] == row['url'])
+            link = next(l for l in record['links'] if l['field'] == field and l['proposed_url'] == row['url'])
             self.assertTrue(link['current_official_content_verified'])
-            self.assertEqual(row['doc_type'], '가격표')
+            self.assertIn(row['doc_type'], {'가격표', '추가PDF'})
             self.assertEqual(row['error'], '')
-            if row['model'] in {'Model Y', 'Model 3'}:
+            if not row['url'].split('?')[0].endswith('.pdf'):
                 self.assertEqual(row['verification_status'], 'OFFICIAL_PAGE')
             else:
                 self.assertEqual(row['verification_status'], 'MATCHED')
