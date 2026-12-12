@@ -1,23 +1,15 @@
 [
   {
     "date": "2026-12-11",
-    "brand": "기아",
-    "model": "EV3",
-    "title": "공식 추가PDF 변경 감지: 기아 EV3",
-    "body": "공식 PDF/가격표 링크의 파일 내용이 이전 체크 대비 변경되었습니다. 상담 전 최신 가격표를 확인해 주세요.",
-    "link": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_ev3.pdf",
+    "article_date": "2026-12-11",
+    "brand": "제네시스",
+    "model": "G90",
+    "vehicle": "제네시스 G90 부분변경",
+    "title": "G90 부분변경 모델 이달 출시…제네시스 라인업 강화 - 기독일보",
+    "body": "제네시스 G90 부분변경 모델이 이달 출시되어 브랜드 라인업이 강화될 예정입니다.",
+    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zLWhHREdTNjcxYnZZOWdZQ0JxMEpRVV95LURLNlZ1S3gxa1NLa0c5VlZFSGVvTXVTc2tveDhXNGQ0TVdtVXFkTXZRdkRIbmVsdzNIaC1IMl9KNGRO0gFcQVVfeXFMTzMtaEdER1M2NzFidlk5Z1lDQnEwSlFVX3ktREs2VnVLeDFrU0trRzlWVkVIZW9NdVNza294OFc0ZDRNV21VcWRNdlF2REhuZWx3M0hoLUgyX0o0ZE4?oc=5",
+    "published": "2026-12-11T10:38:08+09:00",
     "severity": "warning",
-    "source": "price_link_checker"
-  },
-  {
-    "date": "2026-12-11",
-    "brand": "",
-    "model": "",
-    "title": "최근 검증 완료된 주요 신차/가격표 이슈가 없습니다.",
-    "body": "구글시트 검증 기준을 통과한 최근 7일 이내 신차·가격표 소식이 없습니다.",
-    "link": "",
-    "published": "",
-    "severity": "info",
     "source": "newcar_watch_verified"
   }
 ]
