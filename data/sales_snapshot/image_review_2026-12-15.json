@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "brand": "볼보",
+      "model": "ES90",
+      "image_url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt9e3b3be0d6c3eeb2/690daac360c00d48e7de5019/Exterior-bento-front-4x5-ES90.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+      "source_url": "https://www.volvocars.com/kr/cars/es90-electric/",
+      "sha256": "69530ef4f1035c3858481d2324f8e0f72d8117f5a18621dc8fe47695c12899da",
+      "width": 3840,
+      "height": 4800
+    },
+    {
+      "brand": "폴스타",
+      "model": "Polestar 4",
+      "image_url": "https://www.polestar.com/dato-assets/94392/1775808857-02-polestar-4-c-27-overview-intro-d.png?dpr=1&fit=min&fm=png&only-imgix=true&q=80&w=1120",
+      "source_url": "https://www.polestar.com/kr/polestar-4-models/polestar-4-coupe/",
+      "sha256": "113f0275355413b97c79d2d2b9396d69faac05bc17af89dfd63442533aff1d7b",
+      "width": 1120,
+      "height": 492
+    }
+  ]
+}

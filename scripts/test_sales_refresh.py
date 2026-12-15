@@ -26,12 +26,12 @@ class SalesRefreshTests(unittest.TestCase):
         self.assertEqual(list(sales.model), list(expected.model))
         self.assertEqual(list(sales.units_sold), list(expected.units_sold))
         self.assertEqual(list(master['rank'].astype(int)), list(range(1, 51)))
-        self.assertEqual(master.source_period.value_counts().to_dict(), {"국산 2026-11": 38, "수입 2026-10": 12})
+        self.assertEqual(master.source_period.value_counts().to_dict(), {"국산 2026-11": 38, "수입 2026-11": 12})
         self.assertTrue(master.price_url.str.startswith("https://").all())
         old = pd.read_csv(build.BASELINE, dtype=str).fillna("").set_index(["brand", "model"], drop=False)
         audit = json.loads(AUDIT.read_text())
         changes = {(c['brand'], c['model'], c['field']): c for c in audit['changes']}
-        self.assertEqual(len(set(zip(master.brand, master.model)) & set(old.index)), 46)
+        self.assertEqual(len(set(zip(master.brand, master.model)) & set(old.index)), 48)
         for _, row in master.iterrows():
             key = (row.brand, row.model)
             old_rank = int(old.loc[key, 'rank']) if key in old.index else None
@@ -45,13 +45,13 @@ class SalesRefreshTests(unittest.TestCase):
         self.assertNotIn('아반떼', master.model.tolist())
         self.assertIn('디 올 뉴 아반떼', master.model.tolist())
         self.assertNotIn('더 뉴 아이오닉 6', master.model.tolist())
-        self.assertEqual(sales.iloc[-1].model, 'EV6')
-        self.assertEqual(int(sales.iloc[-1].units_sold), 467)
+        self.assertEqual(sales.iloc[-1].model, 'Polestar 4')
+        self.assertEqual(int(sales.iloc[-1].units_sold), 432)
         self.assertEqual(int(reviewed.loc[reviewed.source_period == '국산 2026-11', 'units_sold'].sum()), 110658)
-        self.assertEqual(int(reviewed.loc[reviewed.model == '3 Series', 'units_sold'].iloc[0]), 503)
-        self.assertEqual(set(master.loc[master.rank_change.eq('NEW'), 'model']), {'티볼리', '3 Series', 'GLE-Class', 'All New ES Electric'})
+        self.assertEqual(int(reviewed.loc[reviewed.model == '3 Series', 'units_sold'].iloc[0]), 561)
+        self.assertEqual(set(master.loc[master.rank_change.eq('NEW'), 'model']), {'ES90', 'Polestar 4'})
         retained_sclass = master.loc[master.model.eq('The New S-Class')].iloc[0]
-        self.assertEqual((retained_sclass['rank'], retained_sclass.rank_change), ('40', '▲6'))
+        self.assertEqual((retained_sclass['rank'], retained_sclass.rank_change), ('48', '▼8'))
         self.assertFalse(set(master.model) & {'투싼', '버스/특수', 'SEALION 7', 'Model X', 'All New RAV4', 'SEALION 6 DM-i', '캐스퍼 일렉트릭'})
 
     @contextmanager
@@ -122,11 +122,11 @@ class SalesRefreshTests(unittest.TestCase):
             original = build.VEHICLE_MASTER.read_bytes()
             sales_before = build.MONTHLY_SALES.read_bytes()
             data = pd.read_csv(build.REVIEWED_SALES)
-            data.loc[data.model.eq('ES90'), 'units_sold'] = 467
+            data.loc[data.model.eq('NX'), 'units_sold'] = 432
             raw = json.loads(build.SOURCE_ROWS.read_text())
             for row in raw['imports']:
-                if row['model'] == 'ES90':
-                    row['units'] = 467
+                if row['model'] == 'NX':
+                    row['units'] = 432
             raw['imports'].sort(key=lambda row: -row['units'])
             for rank, row in enumerate(raw['imports'], 1):
                 row['rank'] = rank
@@ -206,37 +206,37 @@ class SalesRefreshTests(unittest.TestCase):
         reviewed = pd.read_csv(build.REVIEWED_SALES).fillna('')
         sales = pd.read_csv(build.MONTHLY_SALES)
         self.assertEqual(len(raw['domestic']), 69)
-        self.assertEqual(len(raw['imports']), 163)
+        self.assertEqual(len(raw['imports']), 168)
         self.assertEqual(sum(row['units'] for row in raw['domestic']), 110658)
-        self.assertEqual(sum(row['units'] for row in raw['imports']), 31117)
+        self.assertEqual(sum(row['units'] for row in raw['imports']), 33025)
         for market in ['domestic', 'imports']:
             rows = raw[market]
             self.assertEqual([row['rank'] for row in rows], list(range(1, len(rows) + 1)))
             self.assertTrue(all(type(row['units']) is int and row['units'] >= 0 for row in rows))
             self.assertEqual([row['units'] for row in rows], sorted([row['units'] for row in rows], reverse=True))
         imports = {row['source_url']: row for row in raw['imports']}
-        self.assertEqual(len(imports), 163)
+        self.assertEqual(len(imports), 168)
         for row in reviewed.itertuples():
             source = imports[row.source_model_url] if row.source_period.startswith('수입') else next(x for x in raw['domestic'] if x['model'] == row.model)
             self.assertEqual((row.model, row.units_sold, row.source_period), (source['model'], source['units'], source['market'] + ' ' + source['period']))
         complete = sorted(raw['domestic'] + raw['imports'], key=lambda row: -row['units'])
         self.assertEqual([(row.model, row.units_sold) for row in sales.itertuples()], [(row['model'], row['units']) for row in complete[:50]])
-        self.assertEqual((complete[49]['model'], complete[49]['units'], complete[50]['model'], complete[50]['units']), ('EV6', 467, 'ES90', 431))
-        previous = json.loads((build.MONTHLY_SALES.parent / 'source_rows_2026-11-12.json').read_text())
+        self.assertEqual((complete[49]['model'], complete[49]['units'], complete[50]['model'], complete[50]['units']), ('Polestar 4', 432, 'NX', 421))
+        previous = json.loads((build.MONTHLY_SALES.parent / 'source_rows_2026-12-11.json').read_text())
         def semantic_rows(rows):
             return {r['source_url']: (r['model'], r['units'], r['market'], r['period']) for r in rows}
-        self.assertNotEqual(semantic_rows(raw['domestic']), semantic_rows(previous['domestic']))
-        self.assertEqual(raw['imports'], previous['imports'])
-        self.assertEqual(len({row['source_url'] for row in complete}), 232)
+        self.assertEqual(semantic_rows(raw['domestic']), semantic_rows(previous['domestic']))
+        self.assertNotEqual(semantic_rows(raw['imports']), semantic_rows(previous['imports']))
+        self.assertEqual(len({row['source_url'] for row in complete}), 237)
         tuscon = {row['source_url'].split('Model=')[-1]: row['units'] for row in raw['domestic'] if '투싼' in row['model']}
         self.assertEqual(tuscon, {'4757': 8848, '4592': 9})
         self.assertEqual([row['units'] for row in raw['domestic'] if row['model'] == '버스/특수'], [282])
         eclass = {row['source_url'].split('Model=')[-1]: row['units'] for row in raw['imports'] if row['model'] == 'E-Class'}
-        self.assertEqual(eclass, {'4516': 3683, '3757': 1})
-        self.assertEqual(sales.loc[sales.model.eq('E-Class'), 'units_sold'].tolist(), [3683])
+        self.assertEqual(eclass, {'4516': 1350})
+        self.assertEqual(sales.loc[sales.model.eq('E-Class'), 'units_sold'].tolist(), [1350])
         # This is the exact master blob deployed before this update, including old movements.
         baseline = build.BASELINE.read_bytes()
-        self.assertEqual(hashlib.sha1(b'blob ' + str(len(baseline)).encode() + b'\0' + baseline).hexdigest(), '969792ee2259d53ea99edf95e27875eedf486769')
+        self.assertEqual(hashlib.sha1(b'blob ' + str(len(baseline)).encode() + b'\0' + baseline).hexdigest(), '673dc1a6503538266c33fb46302e58a567b2d81e')
 
     def test_selected_images_have_model_review_evidence(self):
         master = pd.read_csv(build.VEHICLE_MASTER, dtype=str).fillna('')
@@ -254,6 +254,8 @@ class SalesRefreshTests(unittest.TestCase):
         evidence.update({(r['brand'], r['model']): r for r in recent['records']})
         # Retained/re-entering images are checked against historical exact-URL evidence.
         # This does not assert a fresh download or visual review for this update.
+        current = json.loads((build.MONTHLY_SALES.parent / 'image_review_2026-12-15.json').read_text())
+        evidence.update({(r['brand'], r['model']): r for r in current['records']})
         self.assertEqual(len(set(zip(master.brand, master.model)) & set(evidence)), 50)
         for _, row in master.iterrows():
             item = evidence[(row.brand, row.model)]
@@ -268,12 +270,12 @@ class SalesRefreshTests(unittest.TestCase):
         self.assertIn('대표 이미지', truck.note)
 
     def test_entrant_metadata_matches_verified_generation_and_links(self):
-        evidence = json.loads((build.MONTHLY_SALES.parent / 'verified_entrant_metadata_2026-12-11.json').read_text())
+        evidence = json.loads((build.MONTHLY_SALES.parent / 'verified_entrant_metadata_2026-12-15.json').read_text())
         master = pd.read_csv(build.VEHICLE_MASTER, dtype=str).fillna('')
         reviewed = pd.read_csv(build.REVIEWED_SALES)
         old = pd.read_csv(build.BASELINE, dtype=str).fillna('')
         self.assertTrue(evidence['publication_ready'])
-        self.assertEqual({r['source_model_url'].split('Model=')[-1] for r in evidence['models']}, {'4545', '4650', '4471', '4838'})
+        self.assertEqual({r['source_model_url'].split('Model=')[-1] for r in evidence['models']}, {'4756', '4513'})
         for item in evidence['models']:
             row = master.loc[master.brand.eq(item['brand']) & master.model.eq(item['model'])].iloc[0]
             source = reviewed.loc[reviewed.brand.eq(item['brand']) & reviewed.model.eq(item['model'])].iloc[0]
@@ -290,9 +292,9 @@ class SalesRefreshTests(unittest.TestCase):
             self.assertTrue(all(n > 0 for n in image['dimensions']))
             self.assertEqual(row.image_source_type, 'official_site')
         self.assertTrue(set(item['model'] for item in evidence['models']).isdisjoint(set(old.model)))
-        es = next(item for item in evidence['models'] if item['model'] == 'All New ES Electric')
-        self.assertIn('ES-350e', es['price_url'])
-        self.assertIn('ES-500e', es['catalog_url'])
+        es = next(item for item in evidence['models'] if item['model'] == 'ES90')
+        self.assertIn('es90-electric', es['price_url'])
+        self.assertIn('/support/car/es90', es['catalog_url'])
         self.assertEqual(es['powertrain'], '전기')
 
     def test_document_button_labels_preserve_price_catalog_distinction(self):

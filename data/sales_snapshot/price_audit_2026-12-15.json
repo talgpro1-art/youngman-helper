@@ -1,0 +1,1151 @@
+{
+  "checked_at": "2026-12-15T11:01:07+09:00",
+  "review_scope": "11월 국내·수입 통합 TOP50 공식 가격 링크",
+  "records": [
+    {
+      "rank": 1,
+      "brand": "테슬라",
+      "model": "Model Y",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.tesla.com/ko_kr/modely/design",
+          "proposed_url": "https://www.tesla.com/ko_kr/modely/design",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.tesla.com/ko_kr/modely/design"
+          ],
+          "verification_detail": "Tesla 공식 한국 구성기 검색 색인에서 차종과 원화 구매가격 확인. 일반 HTTP 점검은 403."
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "brand": "현대",
+      "model": "디 올 뉴 투싼",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson_price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson_price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson_price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "98454b199ec1b615f9999bbb23a0b5eea40a4ca37ca56352adf719d7e44f3ad2"
+        },
+        {
+          "field": "catalog_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson-hybrid_price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson-hybrid_price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson-hybrid_price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "c1aaa891a396a75311cfd3a6bc05077a57ec97957231b73fc60f0409be59b15d"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "brand": "현대",
+      "model": "디 올 뉴 아반떼",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "9d7fa1856ca28cd8b464565edcd625352e92f94bf94175ac317d296c45e565a5"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "brand": "기아",
+      "model": "스포티지",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sportage.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sportage.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sportage.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "2ba03ef206b34b84f7cf1b8afa06680fadc1d71576e8f27fc7f72325cbbca94e"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "brand": "기아",
+      "model": "쏘렌토",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sorento.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sorento.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sorento.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "c4ee63ac750b133c16714dd280808d95b042233846a3162c3a657927fd2c30e9"
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "brand": "기아",
+      "model": "셀토스",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_seltos.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_seltos.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_seltos.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "c0f1583c5c71c51563e34edf28b55e12db8cba135dc99df0314cfceedbc7d0ee"
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "brand": "기아",
+      "model": "레이",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "4ff9deb543022cc2e328c6bc054656428f115db60432bc5a88f516ec1cae17ce"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "brand": "기아",
+      "model": "카니발",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_carnival.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_carnival.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_carnival.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "74a962cfff22cdec8e67372d16f18c8c753e045183ca4981aacca6149c015114"
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "brand": "현대",
+      "model": "쏘나타 디 엣지",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/sonata-2027-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/sonata-2027-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/sonata-2027-price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "f7cff872ac05ded5100ac50477e8f9d6556204d1f3f543465cf66c840a1936f8"
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "brand": "현대",
+      "model": "싼타페",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/santafe-2026-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/santafe-2026-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/santafe-2026-price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "30a3ca8bed8a18aa44a6b20dd27c22ffaac250983126caad76ff38eec080acb3"
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "brand": "현대",
+      "model": "더 뉴 그랜저",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "a2bf1a6cd6f92e364d0c97b038640c8ecff4f61d64b0b69fbdee2bb38d30b81f"
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "brand": "현대",
+      "model": "디 올 뉴 팰리세이드",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/palisade-2027-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/palisade-2027-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/palisade-2027-price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "cc596c51804fb75b04f5a67aa1174ec0d8ee55c08c33f225a445bb8df0479fe7"
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "brand": "현대",
+      "model": "포터2",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/porter2-2026-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/porter2-2026-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/porter2-2026-price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "cf13da6e64e336820e9eb7a56c83325b6b6d553754a1dd8b937396bd21e17584"
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "brand": "제네시스",
+      "model": "GV80",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000072",
+          "proposed_url": "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000072",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000072"
+          ],
+          "verification_detail": "제조사 공식 안내 페이지 다시 조회. 제네시스 공식 다운로드 센터에서 GV80 선택 후 12월 가격표 파일 열림 확인."
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "brand": "현대",
+      "model": "코나",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/kona-2027-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/kona-2027-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/kona-2027-price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "428d965675d6f5c280625ff12d0647277773c18c824fabaae0a404ce6b708379"
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "brand": "기아",
+      "model": "K5",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k5.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k5.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k5.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "1585eb369bbc22bf24bc5ec21c5a108fd610d48ecc164394c4a226d2ff7b5fbd"
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "brand": "현대",
+      "model": "버스/트럭",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/kr/ko/c/purchase-guid/catalog",
+          "proposed_url": "https://www.hyundai.com/kr/ko/c/purchase-guid/catalog",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/kr/ko/c/purchase-guid/catalog"
+          ],
+          "verification_detail": "제조사 공식 안내 페이지 다시 조회. 현대 공식 12월 상용 트럭·버스 가격표 모음. 합산 행 전체에 단일 트림 가격을 붙이지 않음."
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "brand": "기아",
+      "model": "EV5",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev5.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev5.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev5.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "91de463e38c0f2f83b560ab562446ba2fea1a71a5af39876ea2b92fafcc63765"
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "brand": "BMW",
+      "model": "5 Series",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+          "proposed_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "6c0ed140cd4302c2e524aad5ccd3d306c257a5278604fb7851a62599e24fb893"
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "brand": "기아",
+      "model": "봉고 3",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_bongo3.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_bongo3.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_bongo3.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "f9ef6ba2ca9c3a368766817eafef0d03696961ee3547daf59d4fccf1432f3b16"
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "brand": "기아",
+      "model": "EV3",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev3.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev3.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev3.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "f42005ba03b4bcd4a699ba74cefb16525f2bc6ead3734abe3bfb9bd4629a4486"
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "brand": "제네시스",
+      "model": "G80",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000076",
+          "proposed_url": "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000076",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000076"
+          ],
+          "verification_detail": "제조사 공식 안내 페이지 다시 조회. 제네시스 공식 다운로드 센터에서 G80 선택 후 12월 가격표 파일 열림 확인."
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "brand": "현대",
+      "model": "더 뉴 스타리아",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria_price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria_price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria_price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "b728a9af300e7307a8b47ad60d6e448ef846b7ac2c44600b0ced52a6abd2eb1c"
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "brand": "기아",
+      "model": "모닝",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_morning.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_morning.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_morning.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "006c7045c98563fcbad5a7fa29a879d5ea4620ffbe5d1ed71f6bb11a22fe0123"
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "brand": "제네시스",
+      "model": "GV70",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000119",
+          "proposed_url": "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000119",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000119"
+          ],
+          "verification_detail": "제조사 공식 안내 페이지 다시 조회. 제네시스 공식 다운로드 센터에서 GV70 선택 후 12월 가격표 파일 열림 확인."
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "brand": "기아",
+      "model": "K8",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k8.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k8.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k8.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "cde472ea2a5149155aa40752f31d304530d48570dfd0a3a1762a9ef3fdf5d759"
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "brand": "벤츠",
+      "model": "E-Class",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf",
+          "proposed_url": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf"
+          ],
+          "verification_detail": "벤츠코리아 공식 가격표 페이지의 다운로드를 열어 12월 PDF의 SHA-256 일치 확인.",
+          "sha256": "6a5a25ab4e07a9ae3153c1866891bdb59361a3715fa37eb593c7edaa1f86623d"
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "brand": "현대",
+      "model": "캐스퍼",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://casper.hyundai.com/wcontents/repn-car/catalog/AX08/AX_CASPER_price.pdf",
+          "proposed_url": "https://casper.hyundai.com/wcontents/repn-car/catalog/AX08/AX_CASPER_price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://casper.hyundai.com/wcontents/repn-car/catalog/AX08/AX_CASPER_price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "1054e01ccf4e52d05af26378a6723ce7610bdc55d062fb79b50a86f6baf17d89"
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "brand": "기아",
+      "model": "니로",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_niro.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_niro.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_niro.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "44ce801063ff0fef71564a1758e7e673a36b1ab62420434b147982fe91f35b24"
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "brand": "기아",
+      "model": "레이 EV",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray-ev.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray-ev.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray-ev.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "c92380e0c2cee46a535263232d0f7b519f7a5c37dc9d898d18904888ffdc25bf"
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "brand": "기아",
+      "model": "PV5",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-cargo.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-cargo.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-cargo.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "88d5912eb4996b661a8a426e2399734f3b561aa72201203c4237dfc5d9c2140d"
+        },
+        {
+          "field": "catalog_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-passenger.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-passenger.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-passenger.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "f48ebd6e12e4d2b2f86108fcec3b9331d344d90c51d2fed41a57b941af5df366"
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "brand": "르노",
+      "model": "그랑 콜레오스",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://cdn.renault.co.kr/upload/asset/price/price_rkm_202612.pdf",
+          "proposed_url": "https://cdn.renault.co.kr/upload/asset/price/price_rkm_202612.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://cdn.renault.co.kr/upload/asset/price/price_rkm_202612.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "1dad52b68ff325e4ab3f26c9e0e12acd3af8c2a37ece2e9f3b243ab54288e6b1"
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "brand": "르노",
+      "model": "필랑트",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://cdn.renault.co.kr/upload/asset/price/price_filante_202612.pdf",
+          "proposed_url": "https://kor.renault.co.kr/upload/asset/price/filante/202612/20261128153556/2612_Filante_Pricelist.pdf",
+          "status": "current",
+          "mutation": "apply_verified_replacement",
+          "replacement_document_content_verified": true,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://kor.renault.co.kr/upload/asset/price/filante/202612/20261128153556/2612_Filante_Pricelist.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "5a31473d1692dfbb080ba83e035e12dc017ea89e51fd0a897e11bf823f5ba06b"
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "brand": "BMW",
+      "model": "X3",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+          "proposed_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "6c0ed140cd4302c2e524aad5ccd3d306c257a5278604fb7851a62599e24fb893"
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "brand": "BYD",
+      "model": "Dolphin",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.bydauto.kr/purchase/build-my-car/dolphin",
+          "proposed_url": "https://www.bydauto.kr/purchase/build-my-car/dolphin",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.bydauto.kr/purchase/build-my-car/dolphin"
+          ],
+          "verification_detail": "제조사 공식 안내 페이지 다시 조회. BYD 코리아 견적 페이지의 Dolphin/Active 두 트림 및 공식 모델 가격 페이지를 교차 확인."
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "brand": "테슬라",
+      "model": "Model 3",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.tesla.com/ko_kr/model3/design",
+          "proposed_url": "https://www.tesla.com/ko_kr/model3/design",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.tesla.com/ko_kr/model3/design"
+          ],
+          "verification_detail": "Tesla 공식 한국 구성기 검색 색인에서 차종과 원화 구매가격 확인. 일반 HTTP 점검은 403."
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "brand": "KGM",
+      "model": "티볼리",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kg-mobility.com/attached/contents/display/file/2000001000100070004/20261130153946230_Ap5hm0.pdf",
+          "proposed_url": "https://www.kg-mobility.com/attached/contents/display/file/2000001000100070004/20261130153946230_Ap5hm0.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kg-mobility.com/attached/contents/display/file/2000001000100070004/20261130153946230_Ap5hm0.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "54385a918e91a5c335ee1c165fe996340e61dcaad9e2bdfaa3dccbc44f515062"
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "brand": "현대",
+      "model": "베뉴",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/venue-2027-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/venue-2027-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/venue-2027-price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "2b40b577183ae120591d55250f27f2eddeb36578d964e963dba8f5c0984962a1"
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "brand": "KGM",
+      "model": "무쏘",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261031233118579_n4Nisd.pdf",
+          "proposed_url": "https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261031233118579_n4Nisd.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261031233118579_n4Nisd.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "6df0651824a43372f79dba5b5befd1528b6a3ceafe64201bd213dba8673cedc0"
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "brand": "BMW",
+      "model": "3 Series",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+          "proposed_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "6c0ed140cd4302c2e524aad5ccd3d306c257a5278604fb7851a62599e24fb893"
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "brand": "쉐보레",
+      "model": "트랙스 크로스오버",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/finance/type-price/2026/13-pdfs/2026%EB%85%84-12%EC%9B%94-%EC%A0%84%EC%B0%A8%EC%A2%85-%EA%B0%80%EA%B2%A9%ED%91%9C.pdf",
+          "proposed_url": "https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/finance/type-price/2026/13-pdfs/2026%EB%85%84-12%EC%9B%94-%EC%A0%84%EC%B0%A8%EC%A2%85-%EA%B0%80%EA%B2%A9%ED%91%9C.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/finance/type-price/2026/13-pdfs/2026%EB%85%84-12%EC%9B%94-%EC%A0%84%EC%B0%A8%EC%A2%85-%EA%B0%80%EA%B2%A9%ED%91%9C.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "4261c84006c8a163d7cc26318ee80d7660623f9b781b7015cb8972848e24052d"
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "brand": "현대",
+      "model": "아이오닉 9",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/ioniq9-2027-price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/ioniq9-2027-price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/ioniq9-2027-price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "0f53fe2797ef515c23f4cc414e0ca7236500618218676ef40fd41adb1f65b770"
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "brand": "렉서스",
+      "model": "All New ES Electric",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.lexus.co.kr/models/ES-350e/",
+          "proposed_url": "https://www.lexus.co.kr/models/ES-350e/",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.lexus.co.kr/models/ES-350e/"
+          ],
+          "verification_detail": "제조사 공식 안내 페이지 다시 조회. ES 350e/500e 전기차 합산. 첫 링크는 대표 ES 350e 가격·제원, 두 번째는 ES 500e 공식 가격·제원. ES 350h 하이브리드와 별도."
+        },
+        {
+          "field": "catalog_url",
+          "existing_url": "https://www.lexus.co.kr/models/ES-500e/",
+          "proposed_url": "https://www.lexus.co.kr/models/ES-500e/",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.lexus.co.kr/models/ES-500e/"
+          ],
+          "verification_detail": "제조사 공식 안내 페이지 다시 조회. ES 500e 공식 별도 가격 및 모델 제원."
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "brand": "기아",
+      "model": "EV4",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev4.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev4.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev4.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "94d88828376f6e4d1a875bb18ad3e091ad6d12dc15945af446bb4f99158494a3"
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "brand": "볼보",
+      "model": "ES90",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.volvocars.com/kr/cars/es90-electric/",
+          "proposed_url": "https://www.volvocars.com/kr/cars/es90-electric/",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.volvocars.com/kr/cars/es90-electric/"
+          ],
+          "verification_detail": "볼보코리아 공식 모델 페이지에서 2027 ES90 소비자가격 72,940,000원 확인."
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "brand": "현대",
+      "model": "스타리아 일렉트릭",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria-electric_price.pdf",
+          "proposed_url": "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria-electric_price.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria-electric_price.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "f60bf114a14352fde645abb814920d609dd411f7038af9b72fd73d54f200e6ac"
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "brand": "기아",
+      "model": "EV6",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev6.pdf",
+          "proposed_url": "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev6.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev6.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "eed7de3dfb70ed8ab3648265be4fb3245011f9cdaaa8689931a6080788da6e6b"
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "brand": "벤츠",
+      "model": "The New S-Class",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf",
+          "proposed_url": "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf"
+          ],
+          "verification_detail": "벤츠코리아 공식 가격표 페이지의 다운로드를 열어 12월 PDF의 SHA-256 일치 확인.",
+          "sha256": "6a5a25ab4e07a9ae3153c1866891bdb59361a3715fa37eb593c7edaa1f86623d"
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "brand": "BMW",
+      "model": "X5",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+          "proposed_url": "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf"
+          ],
+          "verification_detail": "공식 PDF 파일을 다시 내려받아 이전 모델·트림 검수본과 SHA-256 일치 확인.",
+          "sha256": "6c0ed140cd4302c2e524aad5ccd3d306c257a5278604fb7851a62599e24fb893"
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "brand": "폴스타",
+      "model": "Polestar 4",
+      "scope": "candidate_top50",
+      "links": [
+        {
+          "field": "price_url",
+          "existing_url": "https://www.polestar.com/kr/polestar-4-models/polestar-4-coupe/specifications/",
+          "proposed_url": "https://www.polestar.com/kr/polestar-4-models/polestar-4-coupe/specifications/",
+          "status": "current",
+          "mutation": "keep_verified",
+          "replacement_document_content_verified": false,
+          "checked_at": "2026-12-15T11:01:07+09:00",
+          "evidence_urls": [
+            "https://www.polestar.com/kr/polestar-4-models/polestar-4-coupe/specifications/"
+          ],
+          "verification_detail": "폴스타코리아 쿠페 공식 제원·가격표에서 싱글·듀얼 66,900,000원/69,900,000원 확인."
+        }
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "brand": "르노",
+      "model": "필랑트",
+      "field": "price_url",
+      "old": "https://cdn.renault.co.kr/upload/asset/price/price_filante_202612.pdf",
+      "new": "https://kor.renault.co.kr/upload/asset/price/filante/202612/20261128153556/2612_Filante_Pricelist.pdf",
+      "evidence_urls": [
+        "https://www.renault.co.kr/brochures.html",
+        "https://kor.renault.co.kr/upload/asset/price/filante/202612/20261128153556/2612_Filante_Pricelist.pdf"
+      ],
+      "checked_at": "2026-12-15T11:01:07+09:00"
+    }
+  ]
+}

@@ -103,7 +103,7 @@ GitHub Actions 자동 갱신:
 - `catalog_url`: 추가 PDF 링크. 현재는 카탈로그뿐 아니라 HEV 가격표 등 추가 PDF도 포함
 
 판매순위는 `data/sales_snapshot/reviewed_sales.csv`와 새 진입 차량의 공식 자료를 검증한 뒤 `scripts/build_combined_sales_rankings.py`를 실행하면 `vehicle_master.csv`와 `data/sales_snapshot/monthly_sales.csv`를 함께 갱신합니다. 상세 절차와 검증 명령은 `docs/sales_refresh_process.md`를 참고하세요.
-현재 통합 TOP50은 2026년 10월 12일 확인한 국산·수입 모두 2026년 9월 모델별 집계이며, 국산 39개·수입 11개 모델로 구성합니다. 국산 판매와 수입 등록은 서로 다른 지표이므로 영업 참고용으로 사용합니다. 순위변동은 직전 앱 반영본(국산 9월·수입 8월) 대비이며 NEW는 직전 TOP50 밖에서 진입했다는 뜻입니다. 원천 검증 내역은 `data/sales_snapshot/sources_2026-10-12.json`, 전체 222개 모델은 `data/sales_snapshot/source_rows_2026-10-12.json`에 보관합니다.
+현재 통합 TOP50은 2026년 12월 15일 확인한 국산·수입 모두 2026년 11월 모델별 집계이며, 국산 38개·수입 12개 모델로 구성합니다. 국산 판매와 수입 등록은 서로 다른 지표이므로 영업 참고용으로 사용합니다. 순위변동은 직전 앱 반영본(국산 11월·수입 10월) 대비입니다. 전체 원천(국산 69개, 수입 168개)은 `data/sales_snapshot/source_rows_2026-12-15.json`, 공식 가격 근거는 `data/sales_snapshot/price_audit_2026-12-15.json`에 보관합니다.
 
 ## 판매순위/링크 소스 메모
 

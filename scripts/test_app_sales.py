@@ -34,30 +34,35 @@ class AppSalesTests(unittest.TestCase):
     def test_complete_table_periods_and_entrant_cards(self):
         master = pd.read_csv(ROOT / 'vehicle_master.csv').fillna('')
         cards = [item.value for item in self.app.markdown if '<article class="vehicle-card"' in item.value]
+        self.assertEqual(len(cards), 10)
+        for remaining in (40, 30, 20, 10):
+            next(b for b in self.app.button if b.label == f'더 보기 ({remaining}개 남음)').click()
+            self.run_app()
+        cards = [item.value for item in self.app.markdown if '<article class="vehicle-card"' in item.value]
         self.assertEqual(len(cards), 50)
         self.assertEqual(master['rank'].tolist(), list(range(1, 51)))
-        self.assertEqual(set(master.source_period), {'국산 2026-11', '수입 2026-10'})
+        self.assertEqual(set(master.source_period), {'국산 2026-11', '수입 2026-11'})
         for card, (_, row) in zip(cards, master.iterrows()):
             self.assertIn(f'aria-label="{row["rank"]}위 {row.vehicle}"', card)
             self.assertIn(row.source_period, card)
             self.assertIn(str(row.units_sold), card)
-        self.assertIn('기아 EV6', cards[-1])
+        self.assertIn('폴스타 Polestar 4', cards[-1])
         captions = '\n'.join(item.value for item in self.app.caption)
-        self.assertIn('국산·수입 기준월이 다른', captions)
+        self.assertNotIn('국산·수입 기준월이 다른', captions)
         self.assertIn('이전 앱 반영 순위 대비', captions)
         markdown = '\n'.join(item.value for item in self.app.markdown)
-        for name, rank in [('KGM 티볼리', 37), ('BMW 3 Series', 45), ('벤츠 GLE-Class', 47), ('렉서스 All New ES Electric', 48)]:
+        for name, rank in [('볼보 ES90', 45), ('폴스타 Polestar 4', 50)]:
             row = master.loc[master.vehicle.eq(name)].iloc[0]
             self.assertEqual((row['rank'], row['rank_change']), (rank, 'NEW'))
             self.assertIn(name, markdown)
         sclass = master.loc[master.model.eq('The New S-Class')].iloc[0]
-        self.assertEqual((sclass['rank'], sclass.rank_change), (40, '▲6'))
-        self.assertIn('5,508', markdown)
-        self.assertIn('3,683', markdown)
+        self.assertEqual((sclass['rank'], sclass.rank_change), (48, '▼8'))
+        self.assertIn('11,866', markdown)
+        self.assertIn('1,350', markdown)
 
     def test_search_price_links_and_repeated_reset(self):
         master = pd.read_csv(ROOT / 'vehicle_master.csv').fillna('')
-        for model in ['The New S-Class', 'X5', 'GLC-Class']:
+        for model in ['The New S-Class', 'X5', 'ES90', 'Polestar 4']:
             self.app.text_input[0].set_value(model)
             self.app.text_input[1].set_value(model)
             self.run_app()
@@ -90,7 +95,7 @@ class AppSalesTests(unittest.TestCase):
         master = pd.read_csv(ROOT / 'vehicle_master.csv')
         expected = master[master.segment.eq('SUV')]
         cards = [item.value for item in self.app.markdown if '<article class="vehicle-card"' in item.value]
-        self.assertEqual(len(cards), len(expected))
+        self.assertEqual(len(cards), min(10, len(expected)))
         self.app.selectbox[0].select('전체')
         self.run_app()
         self.assertIn('표시 차량: 50개', [item.value for item in self.app.caption])
@@ -112,19 +117,18 @@ class AppSalesTests(unittest.TestCase):
     def test_entrant_options_preserve_generation_and_existing_data(self):
         self.app.radio[0].set_value('전체 차량')
         self.run_app()
-        for name in ['현대 디 올 뉴 투싼', '현대 베뉴', '기아 EV6', '벤츠 The New S-Class', 'BMW X5', '벤츠 GLC-Class']:
+        options = pd.read_csv(ROOT / 'data/option_summary.csv')
+        for name in ['현대 디 올 뉴 투싼', '현대 베뉴', '기아 EV6', '벤츠 The New S-Class', 'BMW X5', '볼보 ES90', '폴스타 Polestar 4']:
             self.app.selectbox[1].select(name)
             self.run_app()
             cards = [item.value for item in self.app.markdown if 'class="option-card"' in item.value]
-            if name in {'현대 디 올 뉴 투싼', '벤츠 The New S-Class', 'BMW X5'}:
+            brand, model = name.split(' ', 1)
+            expected = options[options.brand.eq(brand) & options.model.eq(model)]
+            if expected.empty:
                 self.assertIn('아직 옵션 설명 데이터가 없습니다.', [item.value for item in self.app.info])
                 self.assertEqual(cards, [])  # Do not reuse the old Tucson generation's options.
             else:
-                self.assertEqual(len(cards), 3)
-                options = pd.read_csv(ROOT / 'data/option_summary.csv')
-                model = name.split(' ', 1)[1]
-                expected = options[options.model.eq(model)]
-                self.assertEqual(len(expected), 3)
+                self.assertEqual(len(cards), len(expected))
                 for option in expected.option_name:
                     self.assertTrue(any(option in card for card in cards))
         self.app.radio[0].set_value('TOP10 데모')

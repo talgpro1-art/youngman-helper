@@ -78,7 +78,7 @@ class PriceAuditDisplayTests(unittest.TestCase):
             app = AppTest.from_file(str(ROOT / 'app.py'), default_timeout=20).run()
         self.assertFalse(app.exception)
         cards = [item.value for item in app.markdown if '<article class="vehicle-card"' in item.value]
-        self.assertEqual(len(cards), 50)
+        self.assertEqual(len(cards), 10)
         self.assertIn('가격표 검수: 검수 대기', cards[0])
         self.assertNotIn('2026-11-03', cards[0])
         self.assertIn('가격표 검수: 차종명 일치 · 세대/연식 미검증 · 2026-10-02', cards[1])

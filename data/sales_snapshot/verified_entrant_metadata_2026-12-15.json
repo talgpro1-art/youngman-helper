@@ -1,0 +1,69 @@
+{
+  "publication_ready": true,
+  "models": [
+    {
+      "brand": "볼보",
+      "model": "ES90",
+      "vehicle": "볼보 ES90",
+      "segment": "세단",
+      "powertrain": "전기",
+      "target_tag": "영업 참고",
+      "price_url": "https://www.volvocars.com/kr/cars/es90-electric/",
+      "catalog_url": "https://www.volvocars.com/kr/support/car/es90/",
+      "image_url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt9e3b3be0d6c3eeb2/690daac360c00d48e7de5019/Exterior-bento-front-4x5-ES90.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+      "image_source_url": "https://www.volvocars.com/kr/cars/es90-electric/",
+      "image_source_type": "official_site",
+      "image_review_status": "approved",
+      "image_file": "assets/cars/es90-2026-12.webp",
+      "note": "볼보코리아 공식 소비자 가격 72,940,000원(보조금 제외).",
+      "source_model_url": "https://auto.danawa.com/newcar/?Work=estimate&Model=4756",
+      "generation": "MY2027 ES90 순수 전기 세단",
+      "document_verification": "볼보코리아 공식 소비자 가격 72,940,000원(보조금 제외).",
+      "image_verified": true,
+      "image_identity": "MY2027 ES90 순수 전기 세단",
+      "verified_assets": [
+        {
+          "url": "https://www.volvocars.com/images/cs/v3/assets/blt0feaa88e629251fc/blt9e3b3be0d6c3eeb2/690daac360c00d48e7de5019/Exterior-bento-front-4x5-ES90.jpg?branch=prod_alias&quality=85&format=auto&iar=0&w=3840",
+          "sha256": "69530ef4f1035c3858481d2324f8e0f72d8117f5a18621dc8fe47695c12899da",
+          "bytes": 579183,
+          "dimensions": [
+            3840,
+            4800
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "폴스타",
+      "model": "Polestar 4",
+      "vehicle": "폴스타 Polestar 4",
+      "segment": "SUV",
+      "powertrain": "전기",
+      "target_tag": "영업 참고",
+      "price_url": "https://www.polestar.com/kr/polestar-4-models/polestar-4-coupe/specifications/",
+      "catalog_url": "https://www.polestar.com/kr/polestar-4-models/polestar-4-coupe/",
+      "image_url": "https://www.polestar.com/dato-assets/94392/1775808857-02-polestar-4-c-27-overview-intro-d.png?dpr=1&fit=min&fm=png&only-imgix=true&q=80&w=1120",
+      "image_source_url": "https://www.polestar.com/kr/polestar-4-models/polestar-4-coupe/",
+      "image_source_type": "official_site",
+      "image_review_status": "approved",
+      "image_file": "assets/cars/polestar4-2026-12.webp",
+      "note": "공식 쿠페 가격: 싱글 6,690만원·듀얼 6,990만원. 신형 SUV와 구분.",
+      "source_model_url": "https://auto.danawa.com/newcar/?Work=estimate&Model=4513",
+      "generation": "Polestar 4 coupé",
+      "document_verification": "공식 쿠페 가격: 싱글 6,690만원·듀얼 6,990만원. 신형 SUV와 구분.",
+      "image_verified": true,
+      "image_identity": "Polestar 4 coupé",
+      "verified_assets": [
+        {
+          "url": "https://www.polestar.com/dato-assets/94392/1775808857-02-polestar-4-c-27-overview-intro-d.png?dpr=1&fit=min&fm=png&only-imgix=true&q=80&w=1120",
+          "sha256": "113f0275355413b97c79d2d2b9396d69faac05bc17af89dfd63442533aff1d7b",
+          "bytes": 219935,
+          "dimensions": [
+            1120,
+            492
+          ]
+        }
+      ]
+    }
+  ]
+}
