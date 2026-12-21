@@ -1,5 +1,15 @@
 [
   {
+    "date": "2026-12-21",
+    "brand": "현대",
+    "model": "포터2",
+    "title": "공식 추가PDF 변경 감지: 현대 포터2",
+    "body": "공식 PDF/가격표 링크의 파일 내용이 이전 체크 대비 변경되었습니다. 상담 전 최신 가격표를 확인해 주세요.",
+    "link": "https://www.hyundai.com/contents/repn-car/catalog/porter2-catalog.pdf",
+    "severity": "warning",
+    "source": "price_link_checker"
+  },
+  {
     "date": "2026-12-18",
     "article_date": "2026-12-18",
     "brand": "현대자동차",
@@ -39,6 +49,19 @@
     "source": "newcar_watch_verified"
   },
   {
+    "date": "2026-12-18",
+    "article_date": "2026-12-18",
+    "brand": "현대",
+    "model": "더 뉴 싼타페",
+    "vehicle": "현대 더 뉴 싼타페",
+    "title": "현대자동차, 더 뉴 싼타페 계약 개시 | 뉴스 | 현대자동차그룹 - Hyundai Motor Group",
+    "body": "현대자동차가 더 뉴 싼타페의 공식 계약을 개시한다는 소식입니다.",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFRZUUVmbXF2d2dzTWFIaUZ3Y3pZbWh4VG1QT2Y4eTRzT2xMSGJCN252YVVCWWc4MDY1Vk92bjc4THdBUE9KeFJzcUM3azNaNTRQREswV3pfYmVTSTJzRkJFMDRfZnVWeHpmeUZSQmYxNFVSQzU5STdydDJ2MVRmTUpjQTFQTVNxQ3FkUXFVSE8ycUo3YUNTZA?oc=5",
+    "published": "2026-12-18T08:30:00+09:00",
+    "severity": "warning",
+    "source": "newcar_watch_verified"
+  },
+  {
     "date": "2026-12-17",
     "article_date": "2026-12-17",
     "brand": "제네시스",
@@ -48,19 +71,6 @@
     "body": "제네시스 G80 하이브리드가 공식 출시되었으며 가격은 6880만원으로 공개되었습니다.",
     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjc0pBRE02WlBKVC1xQlp0TU1iMWpwRGF4TEJKaGdsTmlmNG1BcEdRZ0twbUFCRWFiUkZ1cUJubWpqRHNicTZrNG56bldwRy1BczU4TEpXRUFsb1kzRzFZTDYxbw?oc=5",
     "published": "2026-12-17T20:25:19+09:00",
-    "severity": "warning",
-    "source": "newcar_watch_verified"
-  },
-  {
-    "date": "2026-12-14",
-    "article_date": "2026-12-14",
-    "brand": "제네시스",
-    "model": "GV90",
-    "vehicle": "제네시스 GV90",
-    "title": "[단독]제네시스 GV90, 20일 만에 1500대 계약…절반 '2억원' 네오룬 - 뉴스1",
-    "body": "제네시스 GV90가 계약 20일 만에 1,500대 계약을 기록했으며, 이 중 절반이 2억원 수준의 최고급 네오룬 트림인 것으로 파악되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96b0lERzVHdGVxZVg3RVpQWEZCYjg3S0tHYmN6bTRfYnFZUkZna0tCRHp2b0d6Zmx1aE5LbUxEZlZzd1BuQTNadFRYazgtWnRRdXpqQVlaVUtieElxQXk4WQ?oc=5",
-    "published": "2026-12-14T15:10:08+09:00",
     "severity": "warning",
     "source": "newcar_watch_verified"
   }
