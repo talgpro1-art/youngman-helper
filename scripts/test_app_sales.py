@@ -40,12 +40,19 @@ class AppSalesTests(unittest.TestCase):
             self.run_app()
         cards = [item.value for item in self.app.markdown if '<article class="vehicle-card"' in item.value]
         self.assertEqual(len(cards), 50)
+        self.assertEqual(sum('class="consult-rail"' in card for card in cards), 1)
         self.assertEqual(master['rank'].tolist(), list(range(1, 51)))
         self.assertEqual(set(master.source_period), {'국산 2026-11', '수입 2026-11'})
         for card, (_, row) in zip(cards, master.iterrows()):
             self.assertIn(f'aria-label="{row["rank"]}위 {row.vehicle}"', card)
             self.assertIn(row.source_period, card)
             self.assertIn(str(row.units_sold), card)
+            self.assertIn('class="option-trigger" aria-expanded="false"', card)
+            self.assertIn(f'aria-controls="rank-options-{row["rank"]}"', card)
+            self.assertIn(f'id="rank-options-{row["rank"]}"', card)
+            for url in (row.price_url, row.catalog_url):
+                if url:
+                    self.assertIn(f'href="{url}" target="_blank" rel="noopener noreferrer"', unescape(card))
         self.assertIn('폴스타 Polestar 4', cards[-1])
         captions = '\n'.join(item.value for item in self.app.caption)
         self.assertNotIn('국산·수입 기준월이 다른', captions)
@@ -59,6 +66,28 @@ class AppSalesTests(unittest.TestCase):
         self.assertEqual((sclass['rank'], sclass.rank_change), (48, '▼8'))
         self.assertIn('11,866', markdown)
         self.assertIn('1,350', markdown)
+
+    def test_santa_fe_pilot_preserves_sales_and_prior_documents(self):
+        self.app.selectbox[0].select('SUV')
+        for name in ('싼타페', '더 뉴 싼타페', '현대 더 뉴 싼타페'):
+            self.app.text_input[0].set_value(name)
+            self.run_app()
+            cards = [item.value for item in self.app.markdown if '<article class="vehicle-card"' in item.value]
+            self.assertEqual(len(cards), 1)
+            card = cards[0]
+            self.assertIn('10위 현대 싼타페', card)
+            self.assertIn('4,756', card)
+            self.assertIn('국산 2026-11', card)
+            self.assertIn('santafe-2026-price.pdf', card)
+            self.assertIn('santafe-catalog.pdf', card)
+            self.assertIn('세대/연식 미검증', card)
+            self.assertEqual(card.count('the-new-santafe_price.pdf#page=2'), 2)
+            self.assertIn('빌트인 캠 2 Plus', card)
+            self.assertNotIn('최근 1년 출고 차량', card)
+            self.assertNotIn('당사', card)
+        self.app.selectbox[0].select('세단')
+        self.run_app()
+        self.assertTrue(any('검색 결과가 없습니다' in item.value for item in self.app.info))
 
     def test_search_price_links_and_repeated_reset(self):
         master = pd.read_csv(ROOT / 'vehicle_master.csv').fillna('')

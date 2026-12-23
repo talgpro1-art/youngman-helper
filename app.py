@@ -13,6 +13,8 @@ import requests
 import streamlit as st
 from PIL import Image
 
+from option_cards import PRICE_SHEET, SANTA_FE, santa_fe_panel
+
 ROOT = Path(__file__).resolve().parent
 VEHICLE_MASTER = ROOT / "vehicle_master.csv"
 OPTION_SUMMARY = ROOT / "data" / "option_summary.csv"
@@ -470,11 +472,8 @@ def show_updates_preview(notifications: list[dict], newcars: pd.DataFrame) -> No
         refresh = json.loads(status_path.read_text(encoding="utf-8"))
     except (OSError, ValueError):
         refresh = {}
-    if refresh.get("checked_at"):
-        state = "갱신 완료" if refresh.get("status") == "success" else "갱신 실패 · 이전 소식 유지"
-        st.caption(f"소식 자동 확인: {refresh['checked_at']} · {state} (기사일과 다름)")
-    else:
-        st.caption("표시 날짜는 기사 발행일입니다. 소식 자동 확인 시각은 아직 기록되지 않았습니다.")
+    if refresh.get("checked_at") and refresh.get("status") != "success":
+        st.caption("소식 갱신 실패 · 이전 소식 유지")
     visible_notifications = notifications[:5]
     price_updates = [item for item in visible_notifications if safe_str(item.get("source")) == "price_link_checker"]
     notice = next(iter(price_updates or visible_notifications), None)
@@ -512,21 +511,39 @@ def show_updates_preview(notifications: list[dict], newcars: pd.DataFrame) -> No
     </section>
     """, unsafe_allow_html=True)
     with st.expander(f"소식 전체보기 · 알림 {len(visible_notifications)}건 / 로드맵 {len(roadmap)}건"):
+        if refresh.get("checked_at"):
+            state = "갱신 완료" if refresh.get("status") == "success" else "갱신 실패 · 이전 소식 유지"
+            st.caption(f"소식 자동 확인: {refresh['checked_at']} · {state} (기사일과 다름)")
+        else:
+            st.caption("표시 날짜는 기사 발행일입니다. 소식 자동 확인 시각은 아직 기록되지 않았습니다.")
         show_notifications(notifications)
         show_newcar_premium_zone(newcars)
 
 
 def filter_vehicles(df: pd.DataFrame) -> pd.DataFrame:
-    search_col, segment_col = st.columns([3, 1])
-    search = search_col.text_input("차량명 검색", placeholder="예: 쏘렌토, 그랜저, 카니발")
+    with st.container(key="rank_filters"):
+        search_col, segment_col = st.columns([3, 1])
+    search = search_col.text_input("차량명 검색", placeholder="예: 싼타페, 쏘렌토")
     segments = ["전체"] + sorted([safe_str(v) for v in df.get("segment", pd.Series()).dropna().unique().tolist() if safe_str(v)])
     selected_segment = segment_col.selectbox("차급 필터", segments, index=0)
     filtered = df.copy()
     if search.strip():
-        filtered = filtered[filtered["vehicle_name"].str.lower().str.contains(search.strip().lower(), na=False, regex=False)]
+        query = search.strip().lower()
+        matches = filtered["vehicle_name"].str.lower().str.contains(query, na=False, regex=False)
+        if query in (SANTA_FE, "현대 " + SANTA_FE):
+            matches |= filtered["has_santa_fe_options"]
+        filtered = filtered[matches]
     if selected_segment != "전체":
         filtered = filtered[filtered["segment"].astype(str) == selected_segment]
     return filtered.reset_index(drop=True)
+
+
+def rank_link(url: str, label: str, style: str, context: str = "") -> str:
+    accessible = f' aria-label="{escape(context)} {escape(label)} (새 탭)"' if context else ""
+    return (
+        f'<a class="{style}" href="{escape(url)}" target="_blank" rel="noopener noreferrer"{accessible}>'
+        f'{escape(label)}<span class="rank-icon" aria-hidden="true">open_in_new</span></a>'
+    )
 
 
 def show_vehicle_card(row: pd.Series) -> None:
@@ -535,26 +552,58 @@ def show_vehicle_card(row: pd.Series) -> None:
     rank_change = display_rank_change(row.get("rank_change"))
     units = display_units(row.get("units_sold"))
     segment = safe_str(row.get("segment"))
-    tags = [tag for tag in [segment, safe_str(row.get("powertrain")), safe_str(row.get("target_tag"))] if tag]
-    tag_html = "".join(f'<span class="pill">{html_text(tag)}</span>' for tag in tags)
-    tag_html = f'<div class="tag-row">{tag_html}</div>' if tag_html else ""
+    specs = " · ".join(filter(None, [segment, safe_str(row.get("powertrain"))]))
+    target = safe_str(row.get("target_tag"))
+    pilot = row["has_santa_fe_options"]
+    panel_id = f"rank-options-{rank}"
     links = price_links(row)
-    if links:
-        link_html = "".join(f'<a href="{escape(url)}" target="_blank" rel="noopener noreferrer" class="{"compact-link secondary" if secondary else "compact-link"}">{html_text(label)}</a>' for url, label, secondary in links)
+    extra_links = []
+    if pilot:
+        price = rank_link(PRICE_SHEET, "가격표 보기", "rank-price", SANTA_FE + " 가솔린")
+        extra_links = [
+            rank_link(url, "기존 " + label.removeprefix("공식 "), "rank-extra", name)
+            for url, label, _ in links if url.split("#")[0] != PRICE_SHEET.split("#")[0]
+        ]
+        options = santa_fe_panel(panel_id + "-rail")
     else:
-        link_html = '<span class="compact-link disabled">공식 PDF 확인 필요</span>'
+        price = '<span class="rank-price disabled">공식 PDF 확인 필요</span>'
+        if links and row["has_price"]:
+            url, label, _ = links[0]
+            price = rank_link(url, "가격표 보기" if label == "공식 가격표" else label, "rank-price", name)
+        extra_links = [
+            rank_link(url, label, "rank-extra", name)
+            for url, label, secondary in links if secondary or not row["has_price"]
+        ]
+        options = (
+            f'<div class="consult-pending"><strong>{html_text(name)} 주요 옵션</strong>'
+            '<span>이 차량의 옵션별 추가금과 선택 조건은 아직 확인 중입니다.</span></div>'
+        )
     note = safe_str(row.get("note"))
     note_html = f'<div class="card-note">비고: {html_text(note)}</div>' if note else ""
     audit_html = price_audit_html(row)
+    audit_label = "기존 문서 검수" if pilot else "문서 검수"
+    if safe_str(row.get("verification_status")) not in ("MATCHED", "OFFICIAL_PAGE"):
+        audit_label = price_check_label(row)
+    elif "미검증" in audit_html:
+        audit_label = "세대/연식 미검증" if pilot else "문서 검수 · 세대/연식 미검증"
+    if target:
+        note_html += f'<div class="card-note">상담 태그 · {html_text(target)}</div>'
     status_html = '<span class="status-badge">확인 필요</span>' if safe_str(row.get("active"), "Y").upper() == "N" else ""
     thumb_html = vehicle_thumb_html(vehicle_image_source(row), name)
+    context = '<span class="model-context">더 뉴 싼타페 · 가솔린</span>' if pilot else ""
     st.markdown(f"""
     <article class="vehicle-card" aria-label="{html_text(rank)}위 {html_text(name)}">
-      <div><span class="rank-badge">{html_text(rank)}</span><span class="rank-change">변동 {html_text(rank_change)}</span></div>
-      <div>{thumb_html}</div>
-      <div><div class="vehicle-name">{html_text(name)}{status_html}</div><div class="vehicle-meta">{html_text(row.get('source_period'))} 기준</div></div>
-      <div class="vehicle-stats"><div class="vehicle-units">{html_text(units)}<span class="vehicle-meta"> 대</span></div>{tag_html}</div>
-      <div class="vehicle-documents"><div class="vehicle-actions">{link_html}</div>{audit_html}{note_html}</div>
+      <div class="vehicle-summary">
+        <div class="vehicle-rank"><span class="rank-badge">{html_text(rank)}</span><span class="rank-change" aria-label="변동 {html_text(rank_change)}">{html_text(rank_change)}</span></div>
+        <div class="vehicle-image">{thumb_html}</div>
+        <div class="vehicle-info"><div class="vehicle-name">{html_text(name)}{status_html}</div><div class="vehicle-meta">{html_text(specs)}</div></div>
+        <div class="vehicle-stats"><div class="vehicle-units">{html_text(units)}<span> 대</span></div><div class="vehicle-meta">{html_text(row.get('source_period'))}</div></div>
+        <div class="vehicle-actions">{context}{price}<button type="button" class="option-trigger" aria-expanded="false" aria-controls="{panel_id}">
+          <span class="show-label">주요 옵션 보기</span><span class="hide-label">주요 옵션 접기</span><span class="rank-icon" aria-hidden="true">expand_more</span>
+        </button></div>
+        <div class="vehicle-resources">{"".join(extra_links)}<details class="document-check"><summary>{html_text(audit_label)}</summary>{audit_html}{note_html}</details></div>
+      </div>
+      <section class="consult-panel" id="{panel_id}" aria-label="{html_text(name)} 주요 옵션" hidden>{options}</section>
     </article>
     """, unsafe_allow_html=True)
 
@@ -579,17 +628,25 @@ def show_sales_period(df: pd.DataFrame) -> None:
 def show_rank_section(df: pd.DataFrame) -> None:
     st.markdown('<h2 class="mobile-section-title">국산·수입 통합 TOP50</h2>', unsafe_allow_html=True)
     show_sales_period(df)
-    filtered = filter_vehicles(df)
+    # Keep the published name and units. If both versions enter the rankings,
+    # only the new version should present this price sheet.
+    current_model = (df["brand"] == "현대") & (df["model"] == SANTA_FE)
+    pilot = current_model if current_model.any() else (df["brand"] == "현대") & (df["model"] == "싼타페")
+    filtered = filter_vehicles(df.assign(has_santa_fe_options=pilot))
     st.caption(f"표시 차량: {len(filtered)}개")
     if filtered.empty:
         st.info("검색 결과가 없습니다. 차량명을 바꾸거나 차급 필터를 전체로 선택해 주세요.")
         return
-    st.markdown('<div class="rank-list-head"><span>순위 · 변동</span><span>차량</span><span>모델 · 기준월</span><span>판매/등록대수 · 차급</span><span>공식 문서 · 가격표 검수</span></div>', unsafe_allow_html=True)
     # 첫 화면에는 50개 카드를 한 번에 그리지 않고 10개만 먼저 보여줍니다.
     # 카드마다 이미지를 인라인으로 심다 보니 초기 HTML이 커져서 느려졌습니다.
     limit = int(st.session_state.get("rank_limit", 10))
-    for _, row in filtered.head(limit).iterrows():
-        show_vehicle_card(row)
+    with st.container(key="sales_rows"):
+        st.markdown('<div class="rank-list-head"><span>순위</span><span>차량</span><span>판매·등록 대수</span><span>가격표 · 주요 옵션</span></div>', unsafe_allow_html=True)
+        for _, row in filtered.head(limit).iterrows():
+            show_vehicle_card(row)
+    # Only execute the checked-in controls. Vehicle and search data stay outside the script.
+    controls = (ROOT / "assets" / "rank-options.js").read_text(encoding="utf-8")
+    st.html(f"<script>{controls}</script>", unsafe_allow_javascript=True)
     if len(filtered) > limit:
         if st.button(f"더 보기 ({len(filtered) - limit}개 남음)"):
             st.session_state["rank_limit"] = limit + 10
@@ -629,6 +686,8 @@ def show_option_section(df: pd.DataFrame, options: pd.DataFrame, mentions: pd.Da
     selected = st.selectbox("차량 선택", choices)
     row = df[df["vehicle_name"] == selected].iloc[0]
     brand, model, vehicle_name = safe_str(row.get("brand")), safe_str(row.get("model")), safe_str(row.get("vehicle_name"))
+    if brand == "현대" and model == "싼타페":
+        st.caption("아래 설명은 기존 싼타페 기준입니다. 더 뉴 싼타페 가솔린은 TOP50의 ‘주요 옵션 보기’에서 확인하세요.")
     matched = options[(options["brand"].astype(str) == brand) & (options["model"].astype(str) == model)] if not options.empty else pd.DataFrame()
     if matched.empty:
         st.info("아직 옵션 설명 데이터가 없습니다.")
@@ -707,7 +766,7 @@ def main() -> None:
     with tab1:
         hero_path = ROOT / "assets" / "night-garage-hero.png"
         hero_image = f'<img src="{image_file_to_data_url(hero_path)}" alt="" aria-hidden="true">' if hero_path.exists() else ""
-        st.markdown(f'<section class="garage-hero">{hero_image}<div class="garage-hero-copy"><div class="garage-kicker">SALES DESK</div><h1>영맨헬퍼</h1><p>차량 판매순위부터 가격표까지 원클릭으로</p></div></section>', unsafe_allow_html=True)
+        st.markdown(f'<section class="garage-hero">{hero_image}<div class="garage-hero-copy"><h1>영맨헬퍼</h1><p>차량 판매순위부터 가격표까지 원클릭으로</p></div></section>', unsafe_allow_html=True)
         show_updates_preview(notifications, newcars)
         show_rank_section(df)
     with tab2:
