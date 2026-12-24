@@ -1,0 +1,179 @@
+/* Scope additions to the two pilot panels, keeping native rank and Santa Fe cards intact. */
+.ym-news,.iq {font-family:Pretendard,"Pretendard Variable",var(--yh-font);color:var(--yh-ink);letter-spacing:-.018em;line-height:1.48;word-break:keep-all;overflow-wrap:anywhere}
+.ym-news {border:1px solid #dbe3ef;background:white;border-radius:16px;overflow:hidden;box-shadow:0 3px 12px #142c531f}
+.ym-news .rank-icon {font:normal 21px/1 "Material Symbols Rounded";font-feature-settings:"liga";letter-spacing:normal;white-space:nowrap;color:var(--yh-accent)}
+.ym-band+.ym-band {border-top:1px solid #dce4f1}
+.ym-band>summary {cursor:pointer;min-height:60px;display:flex;align-items:center;padding:12px 21px;gap:20px;list-style:none}
+.ym-band>summary::-webkit-details-marker{display:none}
+.ym-band>summary:focus-visible {outline:2px solid #2254bd;outline-offset:-4px}
+.ym-band>summary:hover,.ym-band[open]>summary {background:#f6f9ff}
+.ym-label {display:flex;gap:9px;align-items:center;color:#172d51;font-size:1.03rem;font-weight:740;min-width:172px}
+.ym-num {color:#2556b4;padding:1px 7px;border-radius:7px;background:#e7efff;font-weight:750;font-size:.83rem;font-variant-numeric:tabular-nums}
+.ym-preview {font-size:.95rem;min-width:0;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;color:#3c5171}
+.ym-hint {display:none;color:#596d89;font-size:.83rem}
+.ym-band[open]>summary .ym-hint {display:inline}
+.ym-band[open]>summary .ym-preview {display:none}
+.ym-band>summary>.rank-icon {margin-left:auto;flex:none;color:#49658f;font-size:23px}
+.ym-band[open]>summary>.rank-icon {transform:rotate(180deg)}
+.ym-row {display:grid;align-items:center;grid-template-columns:95px minmax(155px,1fr) minmax(200px,1.8fr) minmax(225px,1.36fr);gap:8px 18px;padding:17px 2px;font-size:.94rem}
+.ym-row+.ym-row {border-top:1px solid #e7ecf4}
+.ym-rows {margin:0 21px}
+.ym-row time,.ym-row small,.ym-check,.ym-empty {font-size:.82rem;letter-spacing:0;color:#586b86}
+.ym-row time {font-variant-numeric:tabular-nums}
+.ym-model {font-weight:720;color:#152945;font-size:1rem}
+.ym-text {color:#304768}
+.ym-text small {display:block;margin-top:4px}
+.ym-schedule {align-items:start}
+.ym-schedule>span {font-size:.84rem;color:#475f81;padding-top:2px}
+.ym-stories {grid-column:3/-1}
+.ym-event {display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px 20px}
+.ym-event+.ym-event {border-top:1px dashed #dce5f3;padding-top:10px;margin-top:10px}
+.ym-check,.ym-empty {padding:12px 0}
+.ym-urgent {color:#b6382b;margin-right:8px}
+.ym-links {display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 14px}
+.stApp .ym-links a,.vehicle-card .iq .consult-source a {color:var(--yh-accent)!important;display:inline-flex;align-items:center;gap:3px;font-weight:610;font-size:.85rem;text-decoration:none;white-space:nowrap;min-height:26px}
+.stApp .ym-links a:hover {text-decoration:underline}
+.ym-links a .rank-icon {font-size:14px}
+.vehicle-card .iq {padding:5px 0 1px}
+.iq-head,.iq-spec,.iq-line,.iq-stat>div:first-child {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.iq-head,.iq-line,.iq-stat>div:first-child {justify-content:space-between}
+.iq-tag {background:#e2ecff;border-radius:6px;color:#244fa4;font-weight:710;padding:4px 9px;font-size:.81rem}
+.iq-spec strong {font-size:1.32rem;letter-spacing:-.035em;font-weight:770}
+.iq-config {font-size:.9rem;color:#445b7b}
+.iq-heading {font-size:1.02rem;font-weight:730;letter-spacing:-.025em;line-height:1.35}
+.iq-head+.iq-heading {margin:18px 0 6px}
+.iq-meters {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 26px;padding:1px 0 18px}
+.iq-stat>div:first-child {gap:0 6px;font-size:.92rem;font-weight:580;color:#304464}
+.iq-stat b {font-size:1.22rem;font-weight:760;letter-spacing:-.035em;color:#1d4cab;font-variant-numeric:tabular-nums}
+.iq-track {height:6px;border-radius:5px;background:#dee6f5;margin-top:6px}
+.iq-track i {display:block;height:100%;background:#3869c8;border-radius:5px}
+.iq-empty {font-size:.93rem;color:#496381;padding-bottom:15px}
+.iq .consult-head {border-top:1px solid #dce5f4;padding-top:10px;min-height:48px}
+.vehicle-card .iq .consult-rail {margin-top:8px;grid-auto-columns:calc((100% - 24px) / 3);scrollbar-width:thin}
+.iq .rail-controls:has(button:first-child:disabled):has(button:last-child:disabled){visibility:hidden}
+.iq .rail-controls button {background:white;width:39px;min-height:39px;height:39px}
+.iq .rail-controls {display:flex}
+.iq-single {max-width:31rem;margin:9px 0}
+.iq-line {align-items:flex-start;gap:6px}
+.iq-line .consult-title {font-size:1.055rem;line-height:1.4;flex:1 1 124px}
+.iq-line .consult-title .rank-icon {font-size:1.32rem}
+.iq-line strong {font-size:1.04rem;line-height:1.4;color:var(--yh-accent);letter-spacing:-.035em;white-space:nowrap;font-weight:760}
+.iq-body {margin:12px 0 16px;color:#495e7b;font-size:.91rem;line-height:1.55}
+.iq-extra {display:block;font-size:.82rem;color:#576b88;margin-top:5px}
+.iq-talk {display:flex;gap:8px;align-items:flex-start;padding-top:12px;margin-top:auto;border-top:1px solid #e5eaf2;font-size:.92rem;font-weight:530;color:#1e375a;line-height:1.5}
+.iq-talk .rank-icon {font-size:1.02rem;color:#315daf;margin-top:3px}
+.iq .consult-source {padding:3px 0 0;line-height:1.5}
+@media(max-width:1080px){
+ .vehicle-card .iq .consult-rail{grid-auto-columns:calc((100% - 12px) / 2)}
+ .iq-meters {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 25px}
+ .ym-row {grid-template-columns:90px minmax(150px,1fr) minmax(160px,1.5fr) minmax(132px,1fr)}
+}
+@media(max-width:760px){
+ .ym-band>summary {padding:13px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 12px;min-height:56px}
+ .ym-band>summary>.rank-icon{grid-row:1;grid-column:2}
+ .ym-preview,.ym-hint {font-size:.84rem;grid-column:1/-1}
+ .ym-label{font-size:.96rem}
+ .ym-rows {margin:0 16px}
+ .ym-row {grid-template-columns:1fr auto;padding:13px 0 10px;gap:4px 0;font-size:.9rem}
+ .ym-row time {grid-column:2;grid-row:1;font-size:.78rem}
+ .ym-schedule>span {grid-column:2;grid-row:1;font-size:.78rem}
+ .ym-stories {grid-column:1/-1}
+ .ym-event {grid-template-columns:1fr;gap:4px}
+ .ym-model {grid-column:1;grid-row:1;font-size:.95rem}
+ .ym-text,.ym-links {grid-column:1/-1;justify-content:flex-start}
+ .ym-links a {min-height:30px}
+ .vehicle-card .iq .consult-rail {grid-auto-columns:90%;--card-gap:10px}
+ .iq-head {gap:6px}
+ .iq-spec {gap:4px 9px}
+ .iq-config {width:100%}
+ .iq-config {font-size:.85rem}
+ .iq-spec strong {font-size:1.17rem}
+ .iq-head+.iq-heading {margin:14px 0 9px}
+ .iq-meters {gap:14px 18px;padding-bottom:16px}
+ .iq-stat>div:first-child {align-items:flex-start;flex-direction:column;gap:1px;font-size:.83rem}
+ .iq-stat b {font-size:1.12rem}
+ .iq-track{height:5px;margin-top:3px}
+ .iq .consult-head {padding-top:8px}
+ .iq .rail-controls button {width:44px;height:44px}
+ .iq .consult-source span{font-size:.76rem}
+ .iq .iq-card {padding:14px}
+ .iq .iq-heading,.iq-line .consult-title,.iq-line strong {font-size:.99rem}
+ .iq-body {margin:8px 0 12px}
+ .iq-talk,.iq-body {font-size:.88rem}
+}
+@media(max-width:390px){.vehicle-card .iq .consult-rail {grid-auto-columns:100%}}
+
+.yr .yr-sub {font-size:.94rem;color:#264a88;font-weight:640}
+.yr .iq-spec {gap:7px 10px}
+.yr .iq-spec strong {font-size:1.24rem}
+.yr .iq-stat em,.yr-record em {font-style:normal;font-size:.81rem;font-weight:730;color:#42649d;min-width:1.1rem;display:inline-block}
+.yr .iq-stat>div:first-child {align-items:flex-end;flex-wrap:nowrap;gap:0 6px;line-height:1.38;min-height:1.9rem}
+.yr .iq-stat>div:first-child span {flex:1;align-self:center;font-size:.91rem;letter-spacing:-.033em}
+.yr .iq-stat>div:first-child b {font-size:1.15rem}
+.yr .iq-stat {display:flex;flex-direction:column;justify-content:flex-end}
+.yr .iq-meters {gap:12px 21px;padding-bottom:7px}
+.yr-more {margin:0 0 8px}
+.yr-more summary {list-style:none;color:#345487;cursor:pointer;font-size:.84rem;font-weight:630;display:flex;align-items:center;gap:3px;justify-content:flex-end;min-height:30px}
+.yr-more summary::-webkit-details-marker{display:none}
+.yr-more[open] summary .rank-icon{transform:rotate(180deg)}
+.yr-more summary:focus-visible {outline:2px solid #315bb2;outline-offset:1px}
+.yr-expanded {background:#fff;border:1px solid #dce5f4;padding:5px 15px;border-radius:12px;max-height:365px;overflow:auto}
+.yr-note {color:#4c6484;padding:8px 0;font-size:.84rem}
+.yr-record {display:grid;grid-template-columns:26px minmax(0,1fr) 90px;align-items:center;border-top:1px solid #e8edf6;padding:9px 0;font-size:.92rem}
+.yr-record b {text-align:right;font-variant-numeric:tabular-nums}
+.yr-record b {color:var(--yh-accent)}
+.yr .consult-head {margin-top:9px;padding-top:15px}
+.yr .consult-rail {margin-top:12px}
+.yr .consult-spec {font-size:.87rem;line-height:1.35}
+.yr .consult-source {display:flex;gap:7px 15px;justify-content:flex-start}
+.yr .consult-source:has(span:not(.rank-icon)){justify-content:space-between}
+.yr-period {font-size:.82rem;text-align:right;color:#50617d;margin:4px 0 2px}
+.yr .consult-source:not(:has(span:not(.rank-icon)))+.yr-period {margin-top:-23px;line-height:22px;pointer-events:none}
+.yr .consult-head:first-child {border-top:0;padding:0;margin-top:1px}
+.yr .iq-line .consult-title {font-size:1rem}
+.yr .iq-body {margin:12px 0 14px}
+@media(max-width:760px){
+ .yr .iq-stat>div:first-child {flex-direction:column;align-items:flex-start}
+ .yr .iq-stat>div:first-child span {align-self:flex-start;font-size:.83rem}
+ .yr .iq-stat>div:first-child b {font-size:1.09rem}
+ .yr .iq-meters {gap:12px 14px}
+ .yr .iq-stat {justify-content:space-between}
+ .yr .iq-stat>div:first-child {flex:1}
+ .yr .iq-spec strong{font-size:1.06rem}
+ .yr .iq-spec {gap:4px 7px}
+ .yr .yr-sub {font-size:.87rem}
+ .yr .iq-head {align-items:center;gap:6px}
+ .yr .consult-source:not(:has(span:not(.rank-icon)))+.yr-period,.yr-period {margin-top:2px;text-align:left;font-size:.78rem}
+ .yr .consult-spec {font-size:.82rem}
+ .yr .consult-head {align-items:center;margin-top:4px;padding-top:10px}
+ .yr .rail-controls {flex-shrink:0}
+ .yr-record {grid-template-columns:21px minmax(0,1fr) 76px;font-size:.83rem}
+ .yr-expanded {padding:4px 9px}
+ .yr-more summary {min-height:34px}
+}
+
+
+.yr .yr-caption {margin-left:6px;display:inline-block;color:#516780;font-size:.83rem;font-weight:520;letter-spacing:-.015em}
+.yr .yr-rate {margin:10px 0 0;padding:9px 10px;background:#eff5ff;border-radius:8px;color:#2754a5;font-size:.84rem;font-weight:620;line-height:1.35;font-variant-numeric:tabular-nums}
+.yr .yr-rate>div {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:3px 6px}
+.yr .yr-rate>div span {white-space:nowrap}
+.yr .yr-rate b {font-size:1.03rem;font-weight:760;letter-spacing:-.03em;margin-left:2px}
+.yr .yr-ref {display:block;font-size:.77rem;color:#48628a;margin-top:3px;font-weight:510;overflow-wrap:anywhere}
+.yr .yr-spec {background:#ebf6f4;color:#146459}
+@media(max-width:760px){
+ .yr .yr-caption {margin:3px 0 0;font-size:.78rem}
+ .yr .yr-rate {font-size:.8rem;padding:8px 9px}
+ .yr .yr-rate b {font-size:.95rem}
+}
+
+.yr .yr-sub {font-size:1.13rem; color:#2452a7; font-weight:750}
+.yr .yr-rate>div b {font-size:1.08rem;line-height:1.2}
+.yr .yr-rate {padding:9px 12px}
+.yr .yr-ref {font-size:.78rem}
+.vehicle-stats .vehicle-meta {font-size:.9rem;font-weight:600}
+.yr .yr-record{gap:0 5px}
+@media(max-width:760px){
+ .vehicle-stats .vehicle-meta {font-size:.76rem}
+ .yr .yr-rate>div b, .yr .yr-sub {font-size:1rem}
+ .yr .yr-caption {display:block}
+}

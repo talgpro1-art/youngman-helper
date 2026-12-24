@@ -1,0 +1,385 @@
+{
+  "checked_at": "2026-12-24",
+  "links": {
+    "https://www.tesla.com/ko_kr/modely/design": {
+      "status": 403,
+      "pdf": false
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson_price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-tucson-hybrid_price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante_price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante-hybrid_price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/the-all-new-avante-catalog.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sportage.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_sportage.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_sorento.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_sorento.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_seltos.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_seltos.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_ray.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_carnival.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/kr/vehicles/carnival/price": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_carnival.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/sonata-2027-price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/sonata-the-edge_catalog.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/the-new-santafe_price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/the-new-santafe-hybrid_price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/santafe-catalog.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/the-new-grandeur-catalog.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/palisade-2027-price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/palisade-catalog.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/porter2-2027-price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/porter2-catalog.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.genesis.com/kr/ko/models/luxury-suv-genesis/gv80/bto": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/kona-2027-price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/kr/ko/e/vehicles/kona-hybrid/price": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/kona-catalog.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k5.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_k5.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev5.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_ev5.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.bmw.co.kr/content/dam/bmw/marketKR/bmw_co_kr/Pricelist/pricelist_dec2026.pdf.asset.1796788790193.pdf": {
+      "status": 503,
+      "pdf": false
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_bongo3.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_bongo3.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev3.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_ev3.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.genesis.com/kr/ko/models/luxury-sedan-genesis/g80/bto": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria_price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria_catalog.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_morning.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_morning.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.genesis.com/kr/ko/support/download-center/genesis-models.html?chngcaropt=000119": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_k8.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_k8.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf": {
+      "status": 403,
+      "pdf": false
+    },
+    "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-Benz_The%20new%20E-Class_Catalogue_20260424.pdf": {
+      "status": 403,
+      "pdf": false
+    },
+    "https://casper.hyundai.com/wcontents/repn-car/catalog/AX08/AX_CASPER_price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://casper.hyundai.com/wcontents/repn-car/catalog/AX08/AX_CASPER_catalog.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_niro.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_niro.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ray-ev.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_ray-ev.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-cargo.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_pv5-passenger.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://cdn.renault.co.kr/upload/asset/price/price_rkm_202612.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://cdn.renault.co.kr/upload/asset/ebrochure/eBrochure_koleos_202610.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://cdn.renault.co.kr/upload/asset/price/price_filante_202612.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.renault.co.kr/hybrid-cars/filante/prices-offers.html?gradeCode=ENS_MDL2P1SERIELIM2": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://cdn.renault.co.kr/upload/asset/ebrochure/eBrochure_filante_202610.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.bydauto.kr/purchase/build-my-car/dolphin": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://www.bydauto.kr/static/file/BYD_DOLPHIN_Catalog.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.tesla.com/ko_kr/model3/design": {
+      "status": 403,
+      "pdf": false
+    },
+    "https://www.kg-mobility.com/attached/contents/display/file/2000001000100070004/20261130153946230_Ap5hm0.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kg-mobility.com/attached/contents/display/file/2000001000100070004/20260530222042959_JzT5Eu.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/venue-2027-price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/venue-catalog.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20261031233118579_n4Nisd.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kg-mobility.com/attached/contents/display/file/200000200010009/20260930235631342_MBxm14.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.bmw.co.kr/ko/all-models/3-series/bmw-3-series-sedan/bmw-3-series-sedan.html": {
+      "status": 503,
+      "pdf": false
+    },
+    "https://www.chevrolet.co.kr/content/dam/chevrolet/as/kr/ko/index/finance/type-price/2026/13-pdfs/2026%EB%85%84-12%EC%9B%94-%EC%A0%84%EC%B0%A8%EC%A2%85-%EA%B0%80%EA%B2%A9%ED%91%9C.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/ioniq9-2027-price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/ioniq9-catalog.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.lexus.co.kr/models/ES-350e/": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://www.lexus.co.kr/models/ES-500e/": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev4.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_ev4.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.volvocar.co.kr/l/volvo-brochure/pdf/MY27-ES90.pdf?ver=202611": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.volvocars.com/kr/support/car/es90/": {
+      "status": 403,
+      "pdf": false
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria-electric_price.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.hyundai.com/contents/repn-car/catalog/the-new-staria-eletric-catalog.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/price/price_ev6.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.kia.com/content/dam/kwp/kr/ko/vehicles/pdf/catalog/catalog_ev6.pdf": {
+      "status": 200,
+      "pdf": true
+    },
+    "https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-Benz_S-Class_Catalogue_20260914.pdf": {
+      "status": 403,
+      "pdf": false
+    },
+    "https://www.bmw.co.kr/ko/all-models/x-series/x5/bmw-x5.html": {
+      "status": 503,
+      "pdf": false
+    },
+    "https://www.polestar.com/kr/polestar-4-models/polestar-4-coupe/specifications/": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://www.polestar.com/kr/configure/polestar-4-coupe/": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://www.polestar.com/kr/polestar-4-models/polestar-4-coupe/": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://www.lexus.co.kr/models/NX-350h/": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://www.lexus.co.kr/models/NX-450h-plus/": {
+      "status": 200,
+      "pdf": false
+    },
+    "https://www.lexus.co.kr/models/NX-450h-plus-F-SPORT/": {
+      "status": 200,
+      "pdf": false
+    }
+  }
+}

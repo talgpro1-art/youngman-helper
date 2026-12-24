@@ -299,11 +299,11 @@ class SalesRefreshTests(unittest.TestCase):
 
     def test_document_button_labels_preserve_price_catalog_distinction(self):
         # Load just the pure link helpers without running Streamlit's module-level UI.
-        tree = ast.parse((build.ROOT / 'app.py').read_text())
+        tree = ast.parse((build.ROOT / 'legacy_app.py').read_text())
         names = {'safe_str', 'is_pdf_url', 'is_hybrid_price_url', 'price_button_label', 'price_links'}
         module = ast.Module(body=[node for node in tree.body if isinstance(node, ast.FunctionDef) and node.name in names], type_ignores=[])
         scope = {'pd': pd}
-        exec(compile(module, 'app.py', 'exec'), scope)
+        exec(compile(module, 'legacy_app.py', 'exec'), scope)
         self.assertFalse(scope['is_hybrid_price_url']('https://www.chevrolet.co.kr/chevrolet-price.pdf'))
         self.assertEqual(scope['price_button_label']('https://www.chevrolet.co.kr/chevrolet-price.pdf'), '공식 가격표')
         links = scope['price_links'](pd.Series({'price_url': 'https://example.com/model-price.pdf', 'catalog_url': 'https://example.com/model-catalog.pdf'}))

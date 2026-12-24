@@ -24,7 +24,7 @@ class AppSalesTests(unittest.TestCase):
         self.reader = patch.object(pd, 'read_csv', side_effect=local_read_csv)
         self.reader.start()
         self.addCleanup(self.reader.stop)
-        self.app = AppTest.from_file(str(ROOT / 'app.py'), default_timeout=20).run()
+        self.app = AppTest.from_file(str(ROOT / 'legacy_app.py'), default_timeout=20).run()
         self.assertFalse(self.app.exception)
 
     def run_app(self):

@@ -12,13 +12,13 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def price_helpers(status_path):
-    tree = ast.parse((ROOT / 'app.py').read_text())
+    tree = ast.parse((ROOT / 'legacy_app.py').read_text())
     names = {'safe_str', 'load_price_checks', 'price_verification_label'}
     functions = [node for node in tree.body if isinstance(node, ast.FunctionDef) and node.name in names]
     for node in functions:
         node.decorator_list = []
     scope = {'pd': pd, 'LINK_STATUS': status_path}
-    exec(compile(ast.Module(body=functions, type_ignores=[]), 'app.py', 'exec'), scope)
+    exec(compile(ast.Module(body=functions, type_ignores=[]), 'legacy_app.py', 'exec'), scope)
     return scope
 
 
@@ -75,7 +75,7 @@ class PriceAuditDisplayTests(unittest.TestCase):
         import streamlit as st
         st.cache_data.clear()
         with patch.object(pd, 'read_csv', side_effect=local_csv):
-            app = AppTest.from_file(str(ROOT / 'app.py'), default_timeout=20).run()
+            app = AppTest.from_file(str(ROOT / 'legacy_app.py'), default_timeout=20).run()
         self.assertFalse(app.exception)
         cards = [item.value for item in app.markdown if '<article class="vehicle-card"' in item.value]
         self.assertEqual(len(cards), 10)
