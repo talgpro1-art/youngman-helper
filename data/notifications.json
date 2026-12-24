@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-23",
+    "article_date": "2026-12-23",
+    "brand": "KGM",
+    "model": "렉스턴 PHEV",
+    "vehicle": "KGM 렉스턴 PHEV",
+    "title": "KGM 렉스턴 PHEV 공개, 4,390만원부터…전기 주행거리 141km - 다나와 자동차",
+    "body": "KGM이 렉스턴 PHEV 모델을 공개하고 시작 가격 4,390만원과 전기 주행거리 141km 등의 주요 사양을 공개했습니다.",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53cG50cmUwb0hiMWpzSWZtaDdtanpNeUxFS3BIdEs3azFvczRrdlktQ2hmenFBTENTdk50ZlJGVnp1S3B2MkI0SDdPR2I?oc=5",
+    "published": "2026-12-23T17:00:26+09:00",
+    "severity": "warning",
+    "source": "newcar_watch_verified"
+  },
+  {
     "date": "2026-12-18",
     "article_date": "2026-12-18",
     "brand": "현대자동차",
@@ -48,19 +61,6 @@
     "body": "현대자동차가 더 뉴 싼타페의 공식 계약을 개시한다는 소식입니다.",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVFRZUUVmbXF2d2dzTWFIaUZ3Y3pZbWh4VG1QT2Y4eTRzT2xMSGJCN252YVVCWWc4MDY1Vk92bjc4THdBUE9KeFJzcUM3azNaNTRQREswV3pfYmVTSTJzRkJFMDRfZnVWeHpmeUZSQmYxNFVSQzU5STdydDJ2MVRmTUpjQTFQTVNxQ3FkUXFVSE8ycUo3YUNTZA?oc=5",
     "published": "2026-12-18T08:30:00+09:00",
-    "severity": "warning",
-    "source": "newcar_watch_verified"
-  },
-  {
-    "date": "2026-12-17",
-    "article_date": "2026-12-17",
-    "brand": "제네시스",
-    "model": "G80",
-    "vehicle": "제네시스 G80 하이브리드",
-    "title": "제네시스 G80 하이브리드 출시... 가격 6880만 원 - https://www.mocar.kr/",
-    "body": "제네시스 G80 하이브리드가 공식 출시되었으며 가격은 6880만원으로 공개되었습니다.",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjc0pBRE02WlBKVC1xQlp0TU1iMWpwRGF4TEJKaGdsTmlmNG1BcEdRZ0twbUFCRWFiUkZ1cUJubWpqRHNicTZrNG56bldwRy1BczU4TEpXRUFsb1kzRzFZTDYxbw?oc=5",
-    "published": "2026-12-17T20:25:19+09:00",
     "severity": "warning",
     "source": "newcar_watch_verified"
   }
